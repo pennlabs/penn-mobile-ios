@@ -29,6 +29,7 @@
 		737F2B27304A244C0093F7A0 /* LabsPlatformSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 737F2B26304A244C0093F7A0 /* LabsPlatformSwift */; };
 		737F2B2A304A38800093F7A0 /* LabsPlatformSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 737F2B29304A38800093F7A0 /* LabsPlatformSwift */; };
 		73E7A02C2CF158F3007BC1E3 /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = 73E7A02B2CF158F3007BC1E3 /* Lottie */; };
+		738A7BF22CEA67370060BFF0 /* RefactorDiningView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 738A7BF12CEA67330060BFF0 /* RefactorDiningView.swift */; };
 		8932693528FC75A5003D4BF9 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8932693428FC75A5003D4BF9 /* WidgetKit.framework */; };
 		8932693728FC75A5003D4BF9 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8932693628FC75A5003D4BF9 /* SwiftUI.framework */; };
 		8932694428FC75A6003D4BF9 /* WidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8932693328FC75A5003D4BF9 /* WidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
@@ -111,6 +112,7 @@
 		6C392E3827B5BE1C0097640B /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
 		6CDC501127B5BCC700698235 /* Development.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Development.xcconfig; sourceTree = "<group>"; };
 		6E4D82162AC8C91C009AB78E /* PennMobileShared.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = PennMobileShared.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		738A7BF12CEA67330060BFF0 /* RefactorDiningView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RefactorDiningView.swift; sourceTree = "<group>"; };
 		8932693328FC75A5003D4BF9 /* WidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		8932693428FC75A5003D4BF9 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
 		8932693628FC75A5003D4BF9 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
@@ -261,6 +263,1094 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		421823FB2CCEB12D0028E510 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				421823F72CCEB12D0028E510 /* EventType.swift */,
+				421823F82CCEB12D0028E510 /* MailComposerCoordinator.swift */,
+				421823F92CCEB12D0028E510 /* PennEvent.swift */,
+				421823FA2CCEB12D0028E510 /* PennEventsAPIManager.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		421824022CCEB1320028E510 /* View Models */ = {
+			isa = PBXGroup;
+			children = (
+				421824002CCEB1320028E510 /* PennEventsViewModel.swift */,
+				421824012CCEB1320028E510 /* PennLocation.swift */,
+			);
+			path = "View Models";
+			sourceTree = "<group>";
+		};
+		421824082CCEB1370028E510 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				421824052CCEB1370028E510 /* PennEventCellView.swift */,
+				421824062CCEB1370028E510 /* PennEventsView.swift */,
+				421824072CCEB1370028E510 /* PennEventsViewerView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		42632AFC2CB9C77B0028CC31 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				42632AF92CB9C77B0028CC31 /* OAuth2NetworkManager.swift */,
+				42632AFA2CB9C77B0028CC31 /* PennAuthRequestable.swift */,
+				42632AFB2CB9C77B0028CC31 /* PennLoginController.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		42632B012CB9C77B0028CC31 /* Banners */ = {
+			isa = PBXGroup;
+			children = (
+				42632AFD2CB9C77B0028CC31 /* BannerDescription.swift */,
+				42632AFE2CB9C77B0028CC31 /* BannerView.swift */,
+				42632AFF2CB9C77B0028CC31 /* BannerViewModel.swift */,
+				42632B002CB9C77B0028CC31 /* UserEngagementPopupView.swift */,
+			);
+			path = Banners;
+			sourceTree = "<group>";
+		};
+		42632B0A2CB9C77B0028CC31 /* Cells */ = {
+			isa = PBXGroup;
+			children = (
+				42632B022CB9C77B0028CC31 /* BuildingCell.swift */,
+				42632B032CB9C77B0028CC31 /* BuildingFoodMenuCell.swift */,
+				42632B042CB9C77B0028CC31 /* BuildingHeaderCell.swift */,
+				42632B052CB9C77B0028CC31 /* BuildingHoursCell.swift */,
+				42632B062CB9C77B0028CC31 /* BuildingImageCell.swift */,
+				42632B072CB9C77B0028CC31 /* BuildingMapCell.swift */,
+				42632B082CB9C77B0028CC31 /* BuildingSectionHeader.swift */,
+				42632B092CB9C77B0028CC31 /* MenuTableView.swift */,
+			);
+			path = Cells;
+			sourceTree = "<group>";
+		};
+		42632B0C2CB9C77B0028CC31 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				42632B0B2CB9C77B0028CC31 /* BuildingProtocol.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		42632B0D2CB9C77B0028CC31 /* Buildings */ = {
+			isa = PBXGroup;
+			children = (
+				42632B0A2CB9C77B0028CC31 /* Cells */,
+				42632B0C2CB9C77B0028CC31 /* Models */,
+			);
+			path = Buildings;
+			sourceTree = "<group>";
+		};
+		42632B162CB9C77B0028CC31 /* Ticket Scanner */ = {
+			isa = PBXGroup;
+			children = (
+				42632B0E2CB9C77B0028CC31 /* ScannerDuplicate.ahap */,
+				42632B0F2CB9C77B0028CC31 /* ScannerError.ahap */,
+				42632B102CB9C77B0028CC31 /* ScannerInvalid.ahap */,
+				42632B112CB9C77B0028CC31 /* ScannerState.swift */,
+				42632B122CB9C77B0028CC31 /* ScannerValid.ahap */,
+				42632B132CB9C77B0028CC31 /* ScannerView.swift */,
+				42632B142CB9C77B0028CC31 /* ScannerViewfinder.swift */,
+				42632B152CB9C77B0028CC31 /* ScannerViewModel.swift */,
+			);
+			path = "Ticket Scanner";
+			sourceTree = "<group>";
+		};
+		42632B182CB9C77B0028CC31 /* Clubs */ = {
+			isa = PBXGroup;
+			children = (
+				42632B162CB9C77B0028CC31 /* Ticket Scanner */,
+				42632B172CB9C77B0028CC31 /* TicketingAPI.swift */,
+			);
+			path = Clubs;
+			sourceTree = "<group>";
+		};
+		42632B1E2CB9C77B0028CC31 /* Contacts */ = {
+			isa = PBXGroup;
+			children = (
+				42ABED2B2CE8EB9F006533CD /* ContactModel.swift */,
+				42D89D542CE94FC9005DFFD4 /* ContactRowView.swift */,
+				42ABED292CE8EB8D006533CD /* ContactsView.swift */,
+				42632B1A2CB9C77B0028CC31 /* ContactManager.swift */,
+			);
+			path = Contacts;
+			sourceTree = "<group>";
+		};
+		42632B222CB9C77B0028CC31 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				42632B1F2CB9C77B0028CC31 /* CourseAlertController.swift */,
+				42632B202CB9C77B0028CC31 /* CourseAlertCreateController.swift */,
+				42632B212CB9C77B0028CC31 /* CourseAlertSettingsController.swift */,
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+		42632B272CB9C77B0028CC31 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				42632B232CB9C77B0028CC31 /* CourseAlert.swift */,
+				42632B242CB9C77B0028CC31 /* CourseAlertSettings.swift */,
+				42632B252CB9C77B0028CC31 /* CourseAlertSettingsOptions.swift */,
+				42632B262CB9C77B0028CC31 /* CourseSection.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		42632B292CB9C77B0028CC31 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				42632B282CB9C77B0028CC31 /* CourseAlertNetworkManager.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		42632B2F2CB9C77B0028CC31 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				42632B2A2CB9C77B0028CC31 /* CourseAlertCell.swift */,
+				42632B2B2CB9C77B0028CC31 /* CourseAlertCreateCell.swift */,
+				42632B2C2CB9C77B0028CC31 /* CourseAlertSettingsCell.swift */,
+				42632B2D2CB9C77B0028CC31 /* SearchResultsCell.swift */,
+				42632B2E2CB9C77B0028CC31 /* ZeroCourseAlertsCell.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		42632B302CB9C77B0028CC31 /* Course Alerts */ = {
+			isa = PBXGroup;
+			children = (
+				42632B222CB9C77B0028CC31 /* Controllers */,
+				42632B272CB9C77B0028CC31 /* Model */,
+				42632B292CB9C77B0028CC31 /* Networking */,
+				42632B2F2CB9C77B0028CC31 /* Views */,
+			);
+			path = "Course Alerts";
+			sourceTree = "<group>";
+		};
+		42632B322CB9C77B0028CC31 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				42632B312CB9C77B0028CC31 /* CoursesViewModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		42632B362CB9C77B0028CC31 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				42632B332CB9C77B0028CC31 /* CoursesDayView.swift */,
+				42632B342CB9C77B0028CC31 /* CoursesView.swift */,
+				42632B352CB9C77B0028CC31 /* CoursesViewController.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		42632B372CB9C77B0028CC31 /* Courses */ = {
+			isa = PBXGroup;
+			children = (
+				42632B322CB9C77B0028CC31 /* Models */,
+				42632B362CB9C77B0028CC31 /* Views */,
+			);
+			path = Courses;
+			sourceTree = "<group>";
+		};
+		42632B392CB9C77B0028CC31 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				42632B382CB9C77B0028CC31 /* DiningLoginController.swift */,
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+		42632B3C2CB9C77B0028CC31 /* Cards */ = {
+			isa = PBXGroup;
+			children = (
+				42632B3A2CB9C77B0028CC31 /* CardHeaderView.swift */,
+				42632B3B2CB9C77B0028CC31 /* CardView.swift */,
+			);
+			path = Cards;
+			sourceTree = "<group>";
+		};
+		42632B462CB9C77B0028CC31 /* PredictionsGraph */ = {
+			isa = PBXGroup;
+			children = (
+				42632B3D2CB9C77B0028CC31 /* DiningAnalyticsGraph.swift */,
+				42632B3E2CB9C77B0028CC31 /* DiningAnalyticsGraphBox.swift */,
+			);
+			path = PredictionsGraph;
+			sourceTree = "<group>";
+		};
+		42632B492CB9C77B0028CC31 /* Insights */ = {
+			isa = PBXGroup;
+			children = (
+				42632B3C2CB9C77B0028CC31 /* Cards */,
+				42632B462CB9C77B0028CC31 /* PredictionsGraph */,
+				42632B472CB9C77B0028CC31 /* AnalyticsCardView.swift */,
+				42632B482CB9C77B0028CC31 /* DiningBalanceView.swift */,
+			);
+			path = Insights;
+			sourceTree = "<group>";
+		};
+		42632B502CB9C77B0028CC31 /* Detail View */ = {
+			isa = PBXGroup;
+			children = (
+				42632B4A2CB9C77B0028CC31 /* DiningVenueDetailHoursView.swift */,
+				42632B4B2CB9C77B0028CC31 /* DiningVenueDetailLocationView.swift */,
+				42632B4C2CB9C77B0028CC31 /* DiningVenueDetailMenuView.swift */,
+				42632B4D2CB9C77B0028CC31 /* DiningVenueDetailView.swift */,
+				42632B4E2CB9C77B0028CC31 /* MenuDisclosureGroup.swift */,
+				42632B4F2CB9C77B0028CC31 /* mock_menu.json */,
+			);
+			path = "Detail View";
+			sourceTree = "<group>";
+		};
+		42632B532CB9C77B0028CC31 /* Venue */ = {
+			isa = PBXGroup;
+			children = (
+				42632B502CB9C77B0028CC31 /* Detail View */,
+				42632B512CB9C77B0028CC31 /* DiningVenueView.swift */,
+				42632B522CB9C77B0028CC31 /* sample-dining-venue.json */,
+			);
+			path = Venue;
+			sourceTree = "<group>";
+		};
+		42632B562CB9C77B0028CC31 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				42632B492CB9C77B0028CC31 /* Insights */,
+				42632B532CB9C77B0028CC31 /* Venue */,
+				42632B542CB9C77B0028CC31 /* DiningView.swift */,
+				42632B552CB9C77B0028CC31 /* DiningViewHeader.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		42632B5D2CB9C77B0028CC31 /* SwiftUI */ = {
+			isa = PBXGroup;
+			children = (
+				42632B562CB9C77B0028CC31 /* Views */,
+				42632B572CB9C77B0028CC31 /* DiningAnalyticsView.swift */,
+				42632B582CB9C77B0028CC31 /* DiningLoginNavigationView.swift */,
+				42632B592CB9C77B0028CC31 /* DiningLoginViewSwiftUI.swift */,
+				42632B5A2CB9C77B0028CC31 /* DiningSettingsView.swift */,
+				42632B5B2CB9C77B0028CC31 /* DiningViewControllerSwiftUI.swift */,
+				42632B5C2CB9C77B0028CC31 /* DiningViewModelSwiftUI.swift */,
+			);
+			path = SwiftUI;
+			sourceTree = "<group>";
+		};
+		42632B5F2CB9C77B0028CC31 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				42632B5E2CB9C77B0028CC31 /* DiningCell.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		42632B602CB9C77B0028CC31 /* Dining */ = {
+			isa = PBXGroup;
+			children = (
+				42632B392CB9C77B0028CC31 /* Controllers */,
+				42632B5D2CB9C77B0028CC31 /* SwiftUI */,
+				42632B5F2CB9C77B0028CC31 /* Views */,
+			);
+			path = Dining;
+			sourceTree = "<group>";
+		};
+		42632B652CB9C77B0028CC31 /* Events */ = {
+			isa = PBXGroup;
+			children = (
+				421823FB2CCEB12D0028E510 /* Models */,
+				421824022CCEB1320028E510 /* View Models */,
+				421824082CCEB1370028E510 /* Views */,
+			);
+			path = Events;
+			sourceTree = "<group>";
+		};
+		42632B6A2CB9C77B0028CC31 /* Fitness */ = {
+			isa = PBXGroup;
+			children = (
+				42632B662CB9C77B0028CC31 /* FitnessRoomRow.swift */,
+				42632B672CB9C77B0028CC31 /* FitnessSettingsView.swift */,
+				42632B682CB9C77B0028CC31 /* FitnessView.swift */,
+			);
+			path = Fitness;
+			sourceTree = "<group>";
+		};
+		42632B6E2CB9C77B0028CC31 /* Generics */ = {
+			isa = PBXGroup;
+			children = (
+				42632B6B2CB9C77B0028CC31 /* AnnouncementHeaderView.swift */,
+				42632B6C2CB9C77B0028CC31 /* GenericControllers.swift */,
+				42632B6D2CB9C77B0028CC31 /* MoveableTableViewController.swift */,
+			);
+			path = Generics;
+			sourceTree = "<group>";
+		};
+		42632B742CB9C77B0028CC31 /* ModularTableView */ = {
+			isa = PBXGroup;
+			children = (
+				42632B6F2CB9C77B0028CC31 /* ModularTableView.swift */,
+				42632B702CB9C77B0028CC31 /* ModularTableViewCell.swift */,
+				42632B712CB9C77B0028CC31 /* ModularTableViewItem.swift */,
+				42632B722CB9C77B0028CC31 /* ModularTableViewItemTypes.swift */,
+				42632B732CB9C77B0028CC31 /* ModularTableViewModel.swift */,
+			);
+			path = ModularTableView;
+			sourceTree = "<group>";
+		};
+		42632B7A2CB9C77B0028CC31 /* Networking + Analytics */ = {
+			isa = PBXGroup;
+			children = (
+				42632B752CB9C77B0028CC31 /* FeedAnalyticsEngine.swift */,
+				42632B762CB9C77B0028CC31 /* FirebaseAnalyticsManager.swift */,
+				42632B772CB9C77B0028CC31 /* ImageNetworkingManager.swift */,
+				42632B782CB9C77B0028CC31 /* Networking.swift */,
+				42632B792CB9C77B0028CC31 /* UserDBManager.swift */,
+			);
+			path = "Networking + Analytics";
+			sourceTree = "<group>";
+		};
+		42632B812CB9C77B0028CC31 /* SwiftUI Views */ = {
+			isa = PBXGroup;
+			children = (
+				42632B7B2CB9C77B0028CC31 /* AlertModifier.swift */,
+				42632B7C2CB9C77B0028CC31 /* BetaBadge.swift */,
+				42632B7D2CB9C77B0028CC31 /* CustomPopupView.swift */,
+				42632B7E2CB9C77B0028CC31 /* FadingScrollView.swift */,
+				42632B7F2CB9C77B0028CC31 /* SafariView.swift */,
+				42632B802CB9C77B0028CC31 /* UIKit Views.swift */,
+			);
+			path = "SwiftUI Views";
+			sourceTree = "<group>";
+		};
+		42632B852CB9C77B0028CC31 /* General */ = {
+			isa = PBXGroup;
+			children = (
+				42632B6E2CB9C77B0028CC31 /* Generics */,
+				42632B742CB9C77B0028CC31 /* ModularTableView */,
+				42632B7A2CB9C77B0028CC31 /* Networking + Analytics */,
+				42632B812CB9C77B0028CC31 /* SwiftUI Views */,
+				42632B822CB9C77B0028CC31 /* KeychainAccessible+Extensions.swift */,
+				42632B832CB9C77B0028CC31 /* Protocols.swift */,
+				42632B842CB9C77B0028CC31 /* UserDefaults + Helpers.swift */,
+			);
+			path = General;
+			sourceTree = "<group>";
+		};
+		42632B8B2CB9C77B0028CC31 /* GSRGroups */ = {
+			isa = PBXGroup;
+			children = (
+				42632B862CB9C77B0028CC31 /* GSRGroupConfirmBookingController.swift */,
+				42632B872CB9C77B0028CC31 /* GSRGroupController.swift */,
+				42632B882CB9C77B0028CC31 /* GSRGroupInviteViewController.swift */,
+				42632B892CB9C77B0028CC31 /* GSRGroupNewIntialController.swift */,
+				42632B8A2CB9C77B0028CC31 /* GSRManageGroupController.swift */,
+			);
+			path = GSRGroups;
+			sourceTree = "<group>";
+		};
+		42632B922CB9C77B0028CC31 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				42632B8B2CB9C77B0028CC31 /* GSRGroups */,
+				42632B8C2CB9C77B0028CC31 /* GSRBookable.swift */,
+				42632B8D2CB9C77B0028CC31 /* GSRController.swift */,
+				42632B8E2CB9C77B0028CC31 /* GSRDeletable.swift */,
+				42632B8F2CB9C77B0028CC31 /* GSRLocationsController.swift */,
+				42632B902CB9C77B0028CC31 /* GSRReservationsController.swift */,
+				42632B912CB9C77B0028CC31 /* GSRTabController.swift */,
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+		42632B9D2CB9C77B0028CC31 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				42632B932CB9C77B0028CC31 /* GSRAPIResponse.swift */,
+				42632B942CB9C77B0028CC31 /* GSRBooking.swift */,
+				42632B952CB9C77B0028CC31 /* GSRDateHandler.swift */,
+				42632B962CB9C77B0028CC31 /* GSRGroup.swift */,
+				42632B972CB9C77B0028CC31 /* GSRGroupUser.swift */,
+				42632B982CB9C77B0028CC31 /* GSRLocation.swift */,
+				42632B992CB9C77B0028CC31 /* GSRLocationModel.swift */,
+				42632B9A2CB9C77B0028CC31 /* GSRReservation.swift */,
+				42632B9B2CB9C77B0028CC31 /* GSRRoom.swift */,
+				42632B9C2CB9C77B0028CC31 /* GSRTimeSlot.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		42632BA02CB9C77B0028CC31 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				42632B9E2CB9C77B0028CC31 /* GSRGroupNetworkManager..swift */,
+				42632B9F2CB9C77B0028CC31 /* GSRNetworkManager.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		42632BA32CB9C77B0028CC31 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				42632BA12CB9C77B0028CC31 /* GSRManageGroupViewModel.swift */,
+				42632BA22CB9C77B0028CC31 /* GSRViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		42632BAE2CB9C77B0028CC31 /* GSRGroups */ = {
+			isa = PBXGroup;
+			children = (
+				42632BA42CB9C77B0028CC31 /* CreateGroupCell.swift */,
+				42632BA52CB9C77B0028CC31 /* GroupCell.swift */,
+				42632BA62CB9C77B0028CC31 /* GroupHeaderCell.swift */,
+				42632BA72CB9C77B0028CC31 /* GroupIndividualSettingView.swift */,
+				42632BA82CB9C77B0028CC31 /* GroupInviteUserCell.swift */,
+				42632BA92CB9C77B0028CC31 /* GroupManageButtonCell.swift */,
+				42632BAA2CB9C77B0028CC31 /* GroupMemberCell.swift */,
+				42632BAB2CB9C77B0028CC31 /* GroupSettingsCell.swift */,
+				42632BAC2CB9C77B0028CC31 /* GSRColorCell.swift */,
+				42632BAD2CB9C77B0028CC31 /* GSRGroupIconView.swift */,
+			);
+			path = GSRGroups;
+			sourceTree = "<group>";
+		};
+		42632BB72CB9C77B0028CC31 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				42632BAE2CB9C77B0028CC31 /* GSRGroups */,
+				42632BAF2CB9C77B0028CC31 /* EmptyView.swift */,
+				42632BB02CB9C77B0028CC31 /* GSRClosedView.swift */,
+				42632BB12CB9C77B0028CC31 /* GSRLocationCell.swift */,
+				42632BB22CB9C77B0028CC31 /* GSRRangeSlider.swift */,
+				42632BB32CB9C77B0028CC31 /* GSRTimeCell.swift */,
+				42632BB42CB9C77B0028CC31 /* NoReservationsCell.swift */,
+				42632BB52CB9C77B0028CC31 /* ReservationCell.swift */,
+				42632BB62CB9C77B0028CC31 /* RoomCell.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		42632BBC2CB9C77B0028CC31 /* ZMRangeSlider */ = {
+			isa = PBXGroup;
+			children = (
+				42632BB82CB9C77B0028CC31 /* RangeSlider.swift */,
+				42632BB92CB9C77B0028CC31 /* TextLayer.swift */,
+				42632BBA2CB9C77B0028CC31 /* ThumbLayer.swift */,
+				42632BBB2CB9C77B0028CC31 /* TrackLayer.swift */,
+			);
+			path = ZMRangeSlider;
+			sourceTree = "<group>";
+		};
+		42632BBD2CB9C77B0028CC31 /* GSR-Booking */ = {
+			isa = PBXGroup;
+			children = (
+				42632B922CB9C77B0028CC31 /* Controllers */,
+				42632B9D2CB9C77B0028CC31 /* Model */,
+				42632BA02CB9C77B0028CC31 /* Networking */,
+				42632BA32CB9C77B0028CC31 /* ViewModel */,
+				42632BB72CB9C77B0028CC31 /* Views */,
+				42632BBC2CB9C77B0028CC31 /* ZMRangeSlider */,
+			);
+			path = "GSR-Booking";
+			sourceTree = "<group>";
+		};
+		42632BC32CB9C77B0028CC31 /* Calendar */ = {
+			isa = PBXGroup;
+			children = (
+				42632BBE2CB9C77B0028CC31 /* CalendarAPI.swift */,
+				42632BBF2CB9C77B0028CC31 /* CalendarEvent.swift */,
+				42632BC02CB9C77B0028CC31 /* HomeCalendarCell.swift */,
+				42632BC12CB9C77B0028CC31 /* HomeCalendarCellItem.swift */,
+				42632BC22CB9C77B0028CC31 /* UniversityNotificationCell.swift */,
+			);
+			path = Calendar;
+			sourceTree = "<group>";
+		};
+		42632BC62CB9C77B0028CC31 /* Dining */ = {
+			isa = PBXGroup;
+			children = (
+				42632BC42CB9C77B0028CC31 /* HomeDiningCell.swift */,
+				42632BC52CB9C77B0028CC31 /* HomeDiningCellItem.swift */,
+			);
+			path = Dining;
+			sourceTree = "<group>";
+		};
+		42632BCA2CB9C77B0028CC31 /* Feature */ = {
+			isa = PBXGroup;
+			children = (
+				42632BC72CB9C77B0028CC31 /* FeatureAnnouncement.swift */,
+				42632BC82CB9C77B0028CC31 /* HomeFeatureCell.swift */,
+				42632BC92CB9C77B0028CC31 /* HomeFeatureCellItem.swift */,
+			);
+			path = Feature;
+			sourceTree = "<group>";
+		};
+		42632BCE2CB9C77B0028CC31 /* Group Invites */ = {
+			isa = PBXGroup;
+			children = (
+				42632BCB2CB9C77B0028CC31 /* GSRGroupInviteCell.swift */,
+				42632BCC2CB9C77B0028CC31 /* HomeGroupInvitesCell.swift */,
+				42632BCD2CB9C77B0028CC31 /* HomeGroupInvitesCellItem.swift */,
+			);
+			path = "Group Invites";
+			sourceTree = "<group>";
+		};
+		42632BD02CB9C77B0028CC31 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				42632BCF2CB9C77B0028CC31 /* BookingRowCell.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		42632BD42CB9C77B0028CC31 /* GSR */ = {
+			isa = PBXGroup;
+			children = (
+				42632BD02CB9C77B0028CC31 /* Views */,
+				42632BD12CB9C77B0028CC31 /* HomeGSRBookingButton.swift */,
+				42632BD22CB9C77B0028CC31 /* HomeGSRCellItem.swift */,
+				42632BD32CB9C77B0028CC31 /* HomeStudyRoomCell.swift */,
+			);
+			path = GSR;
+			sourceTree = "<group>";
+		};
+		42632BD72CB9C77B0028CC31 /* GSR Locations */ = {
+			isa = PBXGroup;
+			children = (
+				42632BD52CB9C77B0028CC31 /* HomeGSRLocationsCell.swift */,
+				42632BD62CB9C77B0028CC31 /* HomeGSRLocationsCellItem.swift */,
+			);
+			path = "GSR Locations";
+			sourceTree = "<group>";
+		};
+		42632BDA2CB9C77B0028CC31 /* GSR Reservations */ = {
+			isa = PBXGroup;
+			children = (
+				42632BD82CB9C77B0028CC31 /* HomeReservationsCell.swift */,
+				42632BD92CB9C77B0028CC31 /* HomeReservationsCellItem.swift */,
+			);
+			path = "GSR Reservations";
+			sourceTree = "<group>";
+		};
+		42632BDD2CB9C77B0028CC31 /* Laundry */ = {
+			isa = PBXGroup;
+			children = (
+				42632BDB2CB9C77B0028CC31 /* HomeLaundryCell.swift */,
+				42632BDC2CB9C77B0028CC31 /* HomeLaundryCellItem.swift */,
+			);
+			path = Laundry;
+			sourceTree = "<group>";
+		};
+		42632BE22CB9C77B0028CC31 /* News */ = {
+			isa = PBXGroup;
+			children = (
+				42632BDE2CB9C77B0028CC31 /* HomeNewsCell.swift */,
+				42632BDF2CB9C77B0028CC31 /* HomeNewsCellItem.swift */,
+				42632BE02CB9C77B0028CC31 /* NativeNewsViewController.swift */,
+				42632BE12CB9C77B0028CC31 /* NewsArticle.swift */,
+			);
+			path = News;
+			sourceTree = "<group>";
+		};
+		42632BEC2CB9C77B0028CC31 /* Post */ = {
+			isa = PBXGroup;
+			children = (
+				42632BE92CB9C77B0028CC31 /* HomePostCell.swift */,
+				42632BEA2CB9C77B0028CC31 /* HomePostCellItem.swift */,
+				42632BEB2CB9C77B0028CC31 /* Post.swift */,
+			);
+			path = Post;
+			sourceTree = "<group>";
+		};
+		42632BEF2CB9C77B0028CC31 /* Spring Fling */ = {
+			isa = PBXGroup;
+			children = (
+				42632BED2CB9C77B0028CC31 /* HomeFlingCell.swift */,
+				42632BEE2CB9C77B0028CC31 /* HomeFlingCellItem.swift */,
+			);
+			path = "Spring Fling";
+			sourceTree = "<group>";
+		};
+		42632BF12CB9C77B0028CC31 /* Update */ = {
+			isa = PBXGroup;
+			children = (
+				42632BF02CB9C77B0028CC31 /* HomeUpdateCellItem.swift */,
+			);
+			path = Update;
+			sourceTree = "<group>";
+		};
+		42632BF62CB9C77B0028CC31 /* Cells */ = {
+			isa = PBXGroup;
+			children = (
+				42632BC32CB9C77B0028CC31 /* Calendar */,
+				42632BC62CB9C77B0028CC31 /* Dining */,
+				42632BCA2CB9C77B0028CC31 /* Feature */,
+				42632BCE2CB9C77B0028CC31 /* Group Invites */,
+				42632BD42CB9C77B0028CC31 /* GSR */,
+				42632BD72CB9C77B0028CC31 /* GSR Locations */,
+				42632BDA2CB9C77B0028CC31 /* GSR Reservations */,
+				42632BDD2CB9C77B0028CC31 /* Laundry */,
+				42632BE22CB9C77B0028CC31 /* News */,
+				42632BEC2CB9C77B0028CC31 /* Post */,
+				42632BEF2CB9C77B0028CC31 /* Spring Fling */,
+				42632BF12CB9C77B0028CC31 /* Update */,
+				42632BF22CB9C77B0028CC31 /* HomeCellConformable.swift */,
+				42632BF32CB9C77B0028CC31 /* HomeCellHeader.swift */,
+				42632BF42CB9C77B0028CC31 /* HomeCellProtocols.swift */,
+				42632BF52CB9C77B0028CC31 /* HomeCellSafeArea.swift */,
+			);
+			path = Cells;
+			sourceTree = "<group>";
+		};
+		42632BFB2CB9C77B0028CC31 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				42632BF72CB9C77B0028CC31 /* BuildingMapWebviewController.swift */,
+				42632BF82CB9C77B0028CC31 /* DiningCellSettingsController.swift */,
+				42632BF92CB9C77B0028CC31 /* HomeViewController.swift */,
+				42632BFA2CB9C77B0028CC31 /* HomeViewController + Delegates.swift */,
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+		42632BFF2CB9C77B0028CC31 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				42632BFC2CB9C77B0028CC31 /* HomeCellItem.swift */,
+				42632BFD2CB9C77B0028CC31 /* HomeItemTypes.swift */,
+				42632BFE2CB9C77B0028CC31 /* HomeTableViewModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		42632C012CB9C77B0028CC31 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				42632C002CB9C77B0028CC31 /* HomeAPIService.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		42632C082CB9C77B0028CC31 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				42632BF62CB9C77B0028CC31 /* Cells */,
+				42632BFB2CB9C77B0028CC31 /* Controllers */,
+				42632BFF2CB9C77B0028CC31 /* Model */,
+				42632C012CB9C77B0028CC31 /* Networking */,
+				42632C022CB9C77B0028CC31 /* CalendarCardView.swift */,
+				42632C032CB9C77B0028CC31 /* HomeCardView.swift */,
+				42632C042CB9C77B0028CC31 /* HomeSublettingBanner.swift */,
+				42632C052CB9C77B0028CC31 /* HomeView.swift */,
+				42632C062CB9C77B0028CC31 /* HomeViewData.swift */,
+				42632C072CB9C77B0028CC31 /* HomeViewModel.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		42632C0A2CB9C77B0028CC31 /* Housing */ = {
+			isa = PBXGroup;
+			children = (
+				42632C092CB9C77B0028CC31 /* Model.swift */,
+			);
+			path = Housing;
+			sourceTree = "<group>";
+		};
+		42632C112CB9C77B0028CC31 /* Cells */ = {
+			isa = PBXGroup;
+			children = (
+				42632C0B2CB9C77B0028CC31 /* AddLaundryCell.swift */,
+				42632C0C2CB9C77B0028CC31 /* LaundryCell.swift */,
+				42632C0D2CB9C77B0028CC31 /* LaundryCell + Graph.swift */,
+				42632C0E2CB9C77B0028CC31 /* LaundryGraphView.swift */,
+				42632C0F2CB9C77B0028CC31 /* LaundryMachineCell.swift */,
+				42632C102CB9C77B0028CC31 /* LaundryMachinesView.swift */,
+			);
+			path = Cells;
+			sourceTree = "<group>";
+		};
+		42632C152CB9C77B0028CC31 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				42632C122CB9C77B0028CC31 /* LaundryMachineCellTappable.swift */,
+				42632C132CB9C77B0028CC31 /* LaundryTableViewController.swift */,
+				42632C142CB9C77B0028CC31 /* RoomSelectionViewController.swift */,
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+		42632C182CB9C77B0028CC31 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				42632C162CB9C77B0028CC31 /* LaundryNotificationCenter.swift */,
+				42632C172CB9C77B0028CC31 /* LaundryRoom.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		42632C1A2CB9C77B0028CC31 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				42632C192CB9C77B0028CC31 /* LaundryAPIService.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		42632C1C2CB9C77B0028CC31 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				42632C1B2CB9C77B0028CC31 /* RoomSelectionView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		42632C1D2CB9C77B0028CC31 /* Laundry */ = {
+			isa = PBXGroup;
+			children = (
+				42632C112CB9C77B0028CC31 /* Cells */,
+				42632C152CB9C77B0028CC31 /* Controllers */,
+				42632C182CB9C77B0028CC31 /* Model */,
+				42632C1A2CB9C77B0028CC31 /* Networking */,
+				42632C1C2CB9C77B0028CC31 /* Views */,
+			);
+			path = Laundry;
+			sourceTree = "<group>";
+		};
+		42632C292CB9C77B0028CC31 /* Login */ = {
+			isa = PBXGroup;
+			children = (
+				42632C1E2CB9C77B0028CC31 /* Account.swift */,
+				42632C1F2CB9C77B0028CC31 /* AuthManager.swift */,
+				42632C202CB9C77B0028CC31 /* CampusExpressLoginController.swift */,
+				42632C212CB9C77B0028CC31 /* CampusExpressNetworkManager.swift */,
+				42632C222CB9C77B0028CC31 /* Degree.swift */,
+				42632C232CB9C77B0028CC31 /* LabsLoginController.swift */,
+				42632C242CB9C77B0028CC31 /* LabsLoginSwiftUI.swift */,
+				42632C252CB9C77B0028CC31 /* LoggedOutView.swift */,
+				42632C262CB9C77B0028CC31 /* PathAtPennNetworkManager.swift */,
+				42632C272CB9C77B0028CC31 /* PennCashNetworkManager.swift */,
+				42632C282CB9C77B0028CC31 /* PennInTouchNetworkManager.swift */,
+			);
+			path = Login;
+			sourceTree = "<group>";
+		};
+		42632C2D2CB9C77B0028CC31 /* Map */ = {
+			isa = PBXGroup;
+			children = (
+				42632C2A2CB9C77B0028CC31 /* AddressMapView.swift */,
+				42632C2B2CB9C77B0028CC31 /* MapViewController.swift */,
+			);
+			path = Map;
+			sourceTree = "<group>";
+		};
+		42632C302CB9C77B0028CC31 /* PAC Code */ = {
+			isa = PBXGroup;
+			children = (
+				42632C2E2CB9C77B0028CC31 /* PacCodeNetworkManager.swift */,
+				42632C2F2CB9C77B0028CC31 /* PacCodeViewController.swift */,
+			);
+			path = "PAC Code";
+			sourceTree = "<group>";
+		};
+		42632C322CB9C77B0028CC31 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				42632C312CB9C77B0028CC31 /* ProfilePageNetworkManager.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		42632C392CB9C77B0028CC31 /* Profile Page */ = {
+			isa = PBXGroup;
+			children = (
+				42632C322CB9C77B0028CC31 /* Networking */,
+				42632C332CB9C77B0028CC31 /* InfoTableViewController.swift */,
+				42632C342CB9C77B0028CC31 /* InfoTableViewModel.swift */,
+				42632C352CB9C77B0028CC31 /* ProfilePageTableViewCell.swift */,
+				42632C362CB9C77B0028CC31 /* ProfilePageViewController.swift */,
+				42632C372CB9C77B0028CC31 /* ProfilePageViewModel.swift */,
+				42632C382CB9C77B0028CC31 /* ProfilePictureTableViewCell.swift */,
+			);
+			path = "Profile Page";
+			sourceTree = "<group>";
+		};
+		42632C412CB9C77B0028CC31 /* More Tab */ = {
+			isa = PBXGroup;
+			children = (
+				42632C302CB9C77B0028CC31 /* PAC Code */,
+				42632C392CB9C77B0028CC31 /* Profile Page */,
+				42632C3A2CB9C77B0028CC31 /* AboutViewController.swift */,
+				42632C3B2CB9C77B0028CC31 /* HeaderViewCell.swift */,
+				42632C3C2CB9C77B0028CC31 /* MoreCell.swift */,
+				42632C3D2CB9C77B0028CC31 /* MoreHeaderView.swift */,
+				42632C3E2CB9C77B0028CC31 /* MoreView.swift */,
+				42632C3F2CB9C77B0028CC31 /* MoreViewController.swift */,
+				42632C402CB9C77B0028CC31 /* ProfileRowView.swift */,
+			);
+			path = "More Tab";
+			sourceTree = "<group>";
+		};
+		42632C432CB9C77B0028CC31 /* News */ = {
+			isa = PBXGroup;
+			children = (
+				42632C422CB9C77B0028CC31 /* NewsViewController.swift */,
+			);
+			path = News;
+			sourceTree = "<group>";
+		};
+		42632C462CB9C77B0028CC31 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				42632C442CB9C77B0028CC31 /* NotificationAPIModel.swift */,
+				42632C452CB9C77B0028CC31 /* NotificationsSetting.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		42632C4A2CB9C77B0028CC31 /* SwiftUI */ = {
+			isa = PBXGroup;
+			children = (
+				42632C472CB9C77B0028CC31 /* NotificationsView.swift */,
+				42632C482CB9C77B0028CC31 /* NotificationsViewControllerSwiftUI.swift */,
+				42632C492CB9C77B0028CC31 /* NotificationViewModel.swift */,
+			);
+			path = SwiftUI;
+			sourceTree = "<group>";
+		};
+		42632C4F2CB9C77B0028CC31 /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				42632C462CB9C77B0028CC31 /* Model */,
+				42632C4A2CB9C77B0028CC31 /* SwiftUI */,
+				42632C4B2CB9C77B0028CC31 /* NotificationPreference.swift */,
+				42632C4C2CB9C77B0028CC31 /* NotificationRequestable.swift */,
+				42632C4D2CB9C77B0028CC31 /* NotificationsTableViewCell.swift */,
+				42632C4E2CB9C77B0028CC31 /* NotificationsTableViewController.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+		42632C552CB9C77B0028CC31 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				42632C502CB9C77B0028CC31 /* OnboardingController.swift */,
+				42632C512CB9C77B0028CC31 /* Page.swift */,
+				42632C522CB9C77B0028CC31 /* PageCell.swift */,
+				42632C532CB9C77B0028CC31 /* SAConfettiView.swift */,
+				42632C542CB9C77B0028CC31 /* SelectionCell.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		42632C5B2CB9C77B0028CC31 /* Penn Mobile AI */ = {
+			isa = PBXGroup;
+			children = (
+				42632C562CB9C77B0028CC31 /* AIChatModel.swift */,
+				42632C572CB9C77B0028CC31 /* AIChatView.swift */,
+				42632C582CB9C77B0028CC31 /* AIChatViewModel.swift */,
+				42632C592CB9C77B0028CC31 /* ChatMessage.swift */,
+				42632C5A2CB9C77B0028CC31 /* ChatMessageView.swift */,
+			);
+			path = "Penn Mobile AI";
+			sourceTree = "<group>";
+		};
+		42632C632CB9C77B0028CC31 /* Polls */ = {
+			isa = PBXGroup;
+			children = (
+				42632C602CB9C77B0028CC31 /* PollsView.swift */,
+				42632C622CB9C77B0028CC31 /* PollView.swift */,
+				42632C5C2CB9C77B0028CC31 /* PollQuestion.swift */,
+				42632C5E2CB9C77B0028CC31 /* PollsNetworkManager.swift */,
+			);
+			path = Polls;
+			sourceTree = "<group>";
+		};
+		42632C662CB9C77B0028CC31 /* Preferences */ = {
+			isa = PBXGroup;
+			children = (
+				42632C642CB9C77B0028CC31 /* PreferencesView.swift */,
+				42632C652CB9C77B0028CC31 /* PreferencesViewController.swift */,
+			);
+			path = Preferences;
+			sourceTree = "<group>";
+		};
+		42632C6C2CB9C77B0028CC31 /* Privacy */ = {
+			isa = PBXGroup;
+			children = (
+				42632C672CB9C77B0028CC31 /* PermissionView.swift */,
+				42632C682CB9C77B0028CC31 /* PrivacyPermissionDelegate.swift */,
+				42632C692CB9C77B0028CC31 /* PrivacyPreference.swift */,
+				42632C6A2CB9C77B0028CC31 /* PrivacyTableViewCell.swift */,
+				42632C6B2CB9C77B0028CC31 /* PrivacyTableViewController.swift */,
+			);
+			path = Privacy;
+			sourceTree = "<group>";
+		};
+		42632C792CB9C77B0028CC31 /* Setup + Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				42632C6D2CB9C77B0028CC31 /* AppDelegate.swift */,
+				42632C6E2CB9C77B0028CC31 /* AppDelegate+NotificationExtension.swift */,
+				42632C6F2CB9C77B0028CC31 /* ControllerModel.swift */,
+				42632C702CB9C77B0028CC31 /* Environment.swift */,
+				42632C712CB9C77B0028CC31 /* Features.swift */,
+				42632C722CB9C77B0028CC31 /* MainTabView.swift */,
+				42632C732CB9C77B0028CC31 /* PennMobile.swift */,
+				42632C742CB9C77B0028CC31 /* RootView.swift */,
+				42632C752CB9C77B0028CC31 /* RootViewController.swift */,
+				42632C762CB9C77B0028CC31 /* SplashViewController.swift */,
+				42632C772CB9C77B0028CC31 /* TabBarController.swift */,
+				42632C782CB9C77B0028CC31 /* Toasts.swift */,
+			);
+			path = "Setup + Navigation";
+			sourceTree = "<group>";
+		};
+		42632C7C2CB9C77B0028CC31 /* Listings */ = {
+			isa = PBXGroup;
+			children = (
+				42632C7A2CB9C77B0028CC31 /* MyListingsActivity.swift */,
+				42632C7B2CB9C77B0028CC31 /* NewListingForm.swift */,
+			);
+			path = Listings;
+			sourceTree = "<group>";
+		};
+		42632C862CB9C77B0028CC31 /* Subletting */ = {
+			isa = PBXGroup;
+			children = (
+				42632C7C2CB9C77B0028CC31 /* Listings */,
+				42632C7D2CB9C77B0028CC31 /* MarketplaceFilterView.swift */,
+				42632C7E2CB9C77B0028CC31 /* MarketplaceView.swift */,
+				42632C7F2CB9C77B0028CC31 /* SubletCandidatesView.swift */,
+				42632C802CB9C77B0028CC31 /* SubletDetailView.swift */,
+				42632C812CB9C77B0028CC31 /* SubletDisplayRow.swift */,
+				42632C822CB9C77B0028CC31 /* SubletInterestForm.swift */,
+				42632C832CB9C77B0028CC31 /* SubletMapView.swift */,
+				42632C842CB9C77B0028CC31 /* SublettingAPI.swift */,
+				42632C852CB9C77B0028CC31 /* SublettingViewModel.swift */,
+			);
+			path = Subletting;
+			sourceTree = "<group>";
+		};
+		42632C8B2CB9C77B0028CC31 /* Supporting_Files */ = {
+			isa = PBXGroup;
+			children = (
+				42632C872CB9C77B0028CC31 /* GoogleService-Info.plist */,
+				42632C882CB9C77B0028CC31 /* Info.plist */,
+			);
+			path = Supporting_Files;
+			sourceTree = "<group>";
+		};
+		42632C8E2CB9C77B0028CC31 /* PennMobile */ = {
+			isa = PBXGroup;
+			children = (
+				42632AFC2CB9C77B0028CC31 /* Auth */,
+				42632B012CB9C77B0028CC31 /* Banners */,
+				42632B0D2CB9C77B0028CC31 /* Buildings */,
+				42632B182CB9C77B0028CC31 /* Clubs */,
+				42632B1E2CB9C77B0028CC31 /* Contacts */,
+				42632B302CB9C77B0028CC31 /* Course Alerts */,
+				42632B372CB9C77B0028CC31 /* Courses */,
+				738A7BEE2CEA65CE0060BFF0 /* RefactorDining */,
+				42632B602CB9C77B0028CC31 /* Dining */,
+				42632B652CB9C77B0028CC31 /* Events */,
+				42632B6A2CB9C77B0028CC31 /* Fitness */,
+				42632B852CB9C77B0028CC31 /* General */,
+				42632BBD2CB9C77B0028CC31 /* GSR-Booking */,
+				42632C082CB9C77B0028CC31 /* Home */,
+				42632C0A2CB9C77B0028CC31 /* Housing */,
+				42632C1D2CB9C77B0028CC31 /* Laundry */,
+				42632C292CB9C77B0028CC31 /* Login */,
+				42632C2D2CB9C77B0028CC31 /* Map */,
+				42632C412CB9C77B0028CC31 /* More Tab */,
+				42632C432CB9C77B0028CC31 /* News */,
+				42632C4F2CB9C77B0028CC31 /* Notifications */,
+				42632C552CB9C77B0028CC31 /* Onboarding */,
+				42632C5B2CB9C77B0028CC31 /* Penn Mobile AI */,
+				42632C632CB9C77B0028CC31 /* Polls */,
+				42632C662CB9C77B0028CC31 /* Preferences */,
+				42632C6C2CB9C77B0028CC31 /* Privacy */,
+				42632C792CB9C77B0028CC31 /* Setup + Navigation */,
+				42632C862CB9C77B0028CC31 /* Subletting */,
+				42632C8B2CB9C77B0028CC31 /* Supporting_Files */,
+				42632C8C2CB9C77B0028CC31 /* Assets.xcassets */,
+				42632C8D2CB9C77B0028CC31 /* PennMobile.entitlements */,
+			);
+			path = PennMobile;
+			sourceTree = "<group>";
+		};
+		42632DCA2CB9C77B0028CC31 /* NotificationServiceExtension */ = {
+			isa = PBXGroup;
+			children = (
+				42632DC72CB9C77B0028CC31 /* Info.plist */,
+				42632DC82CB9C77B0028CC31 /* NotificationService.swift */,
+				42632DC92CB9C77B0028CC31 /* NotificationService+ImageCacheing.swift */,
+			);
+			path = NotificationServiceExtension;
+			sourceTree = "<group>";
+		};
+		42632DCD2CB9C77B0028CC31 /* Courses */ = {
+			isa = PBXGroup;
+			children = (
+				42632DCB2CB9C77B0028CC31 /* CoursesDayWidget.swift */,
+				42632DCC2CB9C77B0028CC31 /* CoursesProvider.swift */,
+			);
+			path = Courses;
+			sourceTree = "<group>";
+		};
+		42632DD02CB9C77B0028CC31 /* Dining */ = {
+			isa = PBXGroup;
+			children = (
+				42632DCE2CB9C77B0028CC31 /* DiningAnalyticsHomeWidget.swift */,
+				42632DCF2CB9C77B0028CC31 /* DiningAnalyticsProvider.swift */,
+			);
+			path = Dining;
+			sourceTree = "<group>";
+		};
+		42632DD32CB9C77B0028CC31 /* Dining Hours */ = {
+			isa = PBXGroup;
+			children = (
+				42632DD12CB9C77B0028CC31 /* DiningHoursProvider.swift */,
+				42632DD22CB9C77B0028CC31 /* DiningHoursWidget.swift */,
+			);
+			path = "Dining Hours";
+			sourceTree = "<group>";
+		};
+		42632DD62CB9C77B0028CC31 /* Fitness */ = {
+			isa = PBXGroup;
+			children = (
+				42632DD42CB9C77B0028CC31 /* FitnessProvider.swift */,
+				42632DD52CB9C77B0028CC31 /* FitnessWidget.swift */,
+			);
+			path = Fitness;
+			sourceTree = "<group>";
+		};
+		42632DDF2CB9C77B0028CC31 /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				42632DCD2CB9C77B0028CC31 /* Courses */,
+				42632DD02CB9C77B0028CC31 /* Dining */,
+				42632DD32CB9C77B0028CC31 /* Dining Hours */,
+				42632DD62CB9C77B0028CC31 /* Fitness */,
+				42632DD72CB9C77B0028CC31 /* Assets.xcassets */,
+				42632DD82CB9C77B0028CC31 /* ConfigurationRepresenting.swift */,
+				42632DD92CB9C77B0028CC31 /* Info.plist */,
+				42632DDA2CB9C77B0028CC31 /* LaundryLiveActivity.swift */,
+				42632DDB2CB9C77B0028CC31 /* ViewExtensions.swift */,
+				42632DDC2CB9C77B0028CC31 /* WidgetBackgroundTypeExtensions.swift */,
+				42632DDD2CB9C77B0028CC31 /* WidgetBundle.swift */,
+				42632DDE2CB9C77B0028CC31 /* WidgetExtension.entitlements */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
 		42632DF12CB9C77B0028CC31 /* en-US */ = {
 			isa = PBXGroup;
 			children = (
@@ -302,6 +1392,111 @@
 			path = fastlane;
 			sourceTree = SOURCE_ROOT;
 		};
+		42632DFF2CB9C77B0028CC31 /* Courses */ = {
+			isa = PBXGroup;
+			children = (
+				42632DFD2CB9C77B0028CC31 /* Course.swift */,
+				42632DFE2CB9C77B0028CC31 /* ScheduleView.swift */,
+			);
+			path = Courses;
+			sourceTree = "<group>";
+		};
+		42632E072CB9C77B0028CC31 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				42632E002CB9C77B0028CC31 /* DiningBalance.swift */,
+				42632E012CB9C77B0028CC31 /* DiningMenu.swift */,
+				42632E022CB9C77B0028CC31 /* DiningPlan.swift */,
+				42632E032CB9C77B0028CC31 /* DiningToken.swift */,
+				42632E042CB9C77B0028CC31 /* DiningVenue.swift */,
+				42632E052CB9C77B0028CC31 /* DiningVenue+Extensions.swift */,
+				42632E062CB9C77B0028CC31 /* PastDiningBalances.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		42632E0B2CB9C77B0028CC31 /* Dining */ = {
+			isa = PBXGroup;
+			children = (
+				42632E072CB9C77B0028CC31 /* Models */,
+				42632E082CB9C77B0028CC31 /* DiningAnalyticsViewModel.swift */,
+				42632E092CB9C77B0028CC31 /* DiningAPI.swift */,
+				42632E0A2CB9C77B0028CC31 /* DiningVenueRow.swift */,
+			);
+			path = Dining;
+			sourceTree = "<group>";
+		};
+		42632E0F2CB9C77B0028CC31 /* Fitness */ = {
+			isa = PBXGroup;
+			children = (
+				42632E0C2CB9C77B0028CC31 /* FitnessAPI.swift */,
+				42632E0D2CB9C77B0028CC31 /* FitnessGraph.swift */,
+				42632E0E2CB9C77B0028CC31 /* FitnessModel.swift */,
+			);
+			path = Fitness;
+			sourceTree = "<group>";
+		};
+		42632E1B2CB9C77B0028CC31 /* General */ = {
+			isa = PBXGroup;
+			children = (
+				42632E102CB9C77B0028CC31 /* BadgeView.swift */,
+				42632E112CB9C77B0028CC31 /* Colors.swift */,
+				42632E122CB9C77B0028CC31 /* Day.swift */,
+				42632E132CB9C77B0028CC31 /* Extensions.swift */,
+				42632E142CB9C77B0028CC31 /* KeychainAccessible.swift */,
+				42632E152CB9C77B0028CC31 /* MeterView.swift */,
+				42632E162CB9C77B0028CC31 /* PhoneNumberFormat.swift */,
+				42632E172CB9C77B0028CC31 /* SearchBar.swift */,
+				42632E182CB9C77B0028CC31 /* SecureStore.swift */,
+				42632E192CB9C77B0028CC31 /* Storage.swift */,
+				42632E1A2CB9C77B0028CC31 /* WidgetKind.swift */,
+			);
+			path = General;
+			sourceTree = "<group>";
+		};
+		42632E1E2CB9C77B0028CC31 /* Laundry */ = {
+			isa = PBXGroup;
+			children = (
+				42632E1C2CB9C77B0028CC31 /* LaundryAttributes.swift */,
+				42632E1D2CB9C77B0028CC31 /* LaundryMachine.swift */,
+			);
+			path = Laundry;
+			sourceTree = "<group>";
+		};
+		42632E212CB9C77B0028CC31 /* Networking + Analytics */ = {
+			isa = PBXGroup;
+			children = (
+				42632E1F2CB9C77B0028CC31 /* Multipart.swift */,
+				42632E202CB9C77B0028CC31 /* NetworkingError.swift */,
+			);
+			path = "Networking + Analytics";
+			sourceTree = "<group>";
+		};
+		42632E242CB9C77B0028CC31 /* Subletting */ = {
+			isa = PBXGroup;
+			children = (
+				42632E222CB9C77B0028CC31 /* SubletDisplayBox.swift */,
+				42632E232CB9C77B0028CC31 /* SublettingModels.swift */,
+			);
+			path = Subletting;
+			sourceTree = "<group>";
+		};
+		42632E262CB9C77B0028CC31 /* PennMobileShared */ = {
+			isa = PBXGroup;
+			children = (
+				738A7BED2CEA656A0060BFF0 /* RefactorDining */,
+				42632DFF2CB9C77B0028CC31 /* Courses */,
+				42632E0B2CB9C77B0028CC31 /* Dining */,
+				42632E0F2CB9C77B0028CC31 /* Fitness */,
+				42632E1B2CB9C77B0028CC31 /* General */,
+				42632E1E2CB9C77B0028CC31 /* Laundry */,
+				42632E212CB9C77B0028CC31 /* Networking + Analytics */,
+				42632E242CB9C77B0028CC31 /* Subletting */,
+				42632E252CB9C77B0028CC31 /* PennMobileShared.h */,
+			);
+			path = PennMobileShared;
+			sourceTree = "<group>";
+		};
 		6C392E3727B5BDF20097640B /* Config */ = {
 			isa = PBXGroup;
 			children = (
@@ -322,6 +1517,21 @@
 				8932693628FC75A5003D4BF9 /* SwiftUI.framework */,
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		738A7BED2CEA656A0060BFF0 /* RefactorDining */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = RefactorDining;
+			sourceTree = "<group>";
+		};
+		738A7BEE2CEA65CE0060BFF0 /* RefactorDining */ = {
+			isa = PBXGroup;
+			children = (
+				738A7BF12CEA67330060BFF0 /* RefactorDiningView.swift */,
+			);
+			path = RefactorDining;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -551,6 +1761,300 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				42632C982CB9C77B0028CC31 /* OAuth2NetworkManager.swift in Sources */,
+				42632C992CB9C77B0028CC31 /* PennAuthRequestable.swift in Sources */,
+				738A7BF22CEA67370060BFF0 /* RefactorDiningView.swift in Sources */,
+				421824092CCEB1370028E510 /* PennEventCellView.swift in Sources */,
+				4218240A2CCEB1370028E510 /* PennEventsView.swift in Sources */,
+				4218240B2CCEB1370028E510 /* PennEventsViewerView.swift in Sources */,
+				42632C9A2CB9C77B0028CC31 /* PennLoginController.swift in Sources */,
+				42632C9B2CB9C77B0028CC31 /* BannerDescription.swift in Sources */,
+				42632C9C2CB9C77B0028CC31 /* BannerView.swift in Sources */,
+				42632C9D2CB9C77B0028CC31 /* BannerViewModel.swift in Sources */,
+				42632C9E2CB9C77B0028CC31 /* UserEngagementPopupView.swift in Sources */,
+				42632C9F2CB9C77B0028CC31 /* BuildingCell.swift in Sources */,
+				42632CA02CB9C77B0028CC31 /* BuildingFoodMenuCell.swift in Sources */,
+				42632CA12CB9C77B0028CC31 /* BuildingHeaderCell.swift in Sources */,
+				42632CA22CB9C77B0028CC31 /* BuildingHoursCell.swift in Sources */,
+				42632CA32CB9C77B0028CC31 /* BuildingImageCell.swift in Sources */,
+				42632CA42CB9C77B0028CC31 /* BuildingMapCell.swift in Sources */,
+				42632CA52CB9C77B0028CC31 /* BuildingSectionHeader.swift in Sources */,
+				42632CA62CB9C77B0028CC31 /* MenuTableView.swift in Sources */,
+				42632CA72CB9C77B0028CC31 /* BuildingProtocol.swift in Sources */,
+				42632CA82CB9C77B0028CC31 /* ScannerState.swift in Sources */,
+				42632CA92CB9C77B0028CC31 /* ScannerView.swift in Sources */,
+				42632CAA2CB9C77B0028CC31 /* ScannerViewfinder.swift in Sources */,
+				42632CAB2CB9C77B0028CC31 /* ScannerViewModel.swift in Sources */,
+				42632CAC2CB9C77B0028CC31 /* TicketingAPI.swift in Sources */,
+				42632CAE2CB9C77B0028CC31 /* ContactManager.swift in Sources */,
+				42632CB12CB9C77B0028CC31 /* CourseAlertController.swift in Sources */,
+				42632CB22CB9C77B0028CC31 /* CourseAlertCreateController.swift in Sources */,
+				42632CB32CB9C77B0028CC31 /* CourseAlertSettingsController.swift in Sources */,
+				42632CB42CB9C77B0028CC31 /* CourseAlert.swift in Sources */,
+				42632CB52CB9C77B0028CC31 /* CourseAlertSettings.swift in Sources */,
+				42632CB62CB9C77B0028CC31 /* CourseAlertSettingsOptions.swift in Sources */,
+				42632CB72CB9C77B0028CC31 /* CourseSection.swift in Sources */,
+				42632CB82CB9C77B0028CC31 /* CourseAlertNetworkManager.swift in Sources */,
+				42632CB92CB9C77B0028CC31 /* CourseAlertCell.swift in Sources */,
+				42632CBA2CB9C77B0028CC31 /* CourseAlertCreateCell.swift in Sources */,
+				42632CBB2CB9C77B0028CC31 /* CourseAlertSettingsCell.swift in Sources */,
+				42632CBC2CB9C77B0028CC31 /* SearchResultsCell.swift in Sources */,
+				42632CBD2CB9C77B0028CC31 /* ZeroCourseAlertsCell.swift in Sources */,
+				42632CBE2CB9C77B0028CC31 /* CoursesViewModel.swift in Sources */,
+				42ABED2A2CE8EB8D006533CD /* ContactsView.swift in Sources */,
+				42632CBF2CB9C77B0028CC31 /* CoursesDayView.swift in Sources */,
+				42632CC02CB9C77B0028CC31 /* CoursesView.swift in Sources */,
+				42632CC12CB9C77B0028CC31 /* CoursesViewController.swift in Sources */,
+				42632CC22CB9C77B0028CC31 /* DiningLoginController.swift in Sources */,
+				42632CC32CB9C77B0028CC31 /* CardHeaderView.swift in Sources */,
+				42632CC42CB9C77B0028CC31 /* CardView.swift in Sources */,
+				42632CC52CB9C77B0028CC31 /* DiningAnalyticsGraph.swift in Sources */,
+				42632CC62CB9C77B0028CC31 /* DiningAnalyticsGraphBox.swift in Sources */,
+				42632CCE2CB9C77B0028CC31 /* AnalyticsCardView.swift in Sources */,
+				42632CCF2CB9C77B0028CC31 /* DiningBalanceView.swift in Sources */,
+				42632CD02CB9C77B0028CC31 /* DiningVenueDetailHoursView.swift in Sources */,
+				42632CD12CB9C77B0028CC31 /* DiningVenueDetailLocationView.swift in Sources */,
+				42632CD22CB9C77B0028CC31 /* DiningVenueDetailMenuView.swift in Sources */,
+				42632CD32CB9C77B0028CC31 /* DiningVenueDetailView.swift in Sources */,
+				42632CD42CB9C77B0028CC31 /* MenuDisclosureGroup.swift in Sources */,
+				42632CD52CB9C77B0028CC31 /* DiningVenueView.swift in Sources */,
+				42632CD62CB9C77B0028CC31 /* DiningView.swift in Sources */,
+				42632CD72CB9C77B0028CC31 /* DiningViewHeader.swift in Sources */,
+				42632CD82CB9C77B0028CC31 /* DiningAnalyticsView.swift in Sources */,
+				42D89D552CE94FC9005DFFD4 /* ContactRowView.swift in Sources */,
+				42632CD92CB9C77B0028CC31 /* DiningLoginNavigationView.swift in Sources */,
+				42632CDA2CB9C77B0028CC31 /* DiningLoginViewSwiftUI.swift in Sources */,
+				42632CDB2CB9C77B0028CC31 /* DiningSettingsView.swift in Sources */,
+				42632CDC2CB9C77B0028CC31 /* DiningViewControllerSwiftUI.swift in Sources */,
+				42632CDD2CB9C77B0028CC31 /* DiningViewModelSwiftUI.swift in Sources */,
+				42632CDE2CB9C77B0028CC31 /* DiningCell.swift in Sources */,
+				42632CE32CB9C77B0028CC31 /* FitnessRoomRow.swift in Sources */,
+				42632CE42CB9C77B0028CC31 /* FitnessSettingsView.swift in Sources */,
+				42632CE52CB9C77B0028CC31 /* FitnessView.swift in Sources */,
+				42632CE72CB9C77B0028CC31 /* AnnouncementHeaderView.swift in Sources */,
+				42632CE82CB9C77B0028CC31 /* GenericControllers.swift in Sources */,
+				42632CE92CB9C77B0028CC31 /* MoveableTableViewController.swift in Sources */,
+				42632CEA2CB9C77B0028CC31 /* ModularTableView.swift in Sources */,
+				42632CEB2CB9C77B0028CC31 /* ModularTableViewCell.swift in Sources */,
+				42632CEC2CB9C77B0028CC31 /* ModularTableViewItem.swift in Sources */,
+				42632CED2CB9C77B0028CC31 /* ModularTableViewItemTypes.swift in Sources */,
+				42632CEE2CB9C77B0028CC31 /* ModularTableViewModel.swift in Sources */,
+				42632CEF2CB9C77B0028CC31 /* FeedAnalyticsEngine.swift in Sources */,
+				42632CF02CB9C77B0028CC31 /* FirebaseAnalyticsManager.swift in Sources */,
+				42632CF12CB9C77B0028CC31 /* ImageNetworkingManager.swift in Sources */,
+				42632CF22CB9C77B0028CC31 /* Networking.swift in Sources */,
+				42632CF32CB9C77B0028CC31 /* UserDBManager.swift in Sources */,
+				42632CF42CB9C77B0028CC31 /* AlertModifier.swift in Sources */,
+				42632CF52CB9C77B0028CC31 /* BetaBadge.swift in Sources */,
+				42632CF62CB9C77B0028CC31 /* CustomPopupView.swift in Sources */,
+				42632CF72CB9C77B0028CC31 /* FadingScrollView.swift in Sources */,
+				42632CF82CB9C77B0028CC31 /* SafariView.swift in Sources */,
+				42632CF92CB9C77B0028CC31 /* UIKit Views.swift in Sources */,
+				42632CFA2CB9C77B0028CC31 /* KeychainAccessible+Extensions.swift in Sources */,
+				42632CFB2CB9C77B0028CC31 /* Protocols.swift in Sources */,
+				42632CFC2CB9C77B0028CC31 /* UserDefaults + Helpers.swift in Sources */,
+				42632CFD2CB9C77B0028CC31 /* GSRGroupConfirmBookingController.swift in Sources */,
+				42632CFE2CB9C77B0028CC31 /* GSRGroupController.swift in Sources */,
+				42632CFF2CB9C77B0028CC31 /* GSRGroupInviteViewController.swift in Sources */,
+				42632D002CB9C77B0028CC31 /* GSRGroupNewIntialController.swift in Sources */,
+				42632D012CB9C77B0028CC31 /* GSRManageGroupController.swift in Sources */,
+				42632D022CB9C77B0028CC31 /* GSRBookable.swift in Sources */,
+				42632D032CB9C77B0028CC31 /* GSRController.swift in Sources */,
+				421824032CCEB1320028E510 /* PennLocation.swift in Sources */,
+				421824042CCEB1320028E510 /* PennEventsViewModel.swift in Sources */,
+				42632D042CB9C77B0028CC31 /* GSRDeletable.swift in Sources */,
+				42632D052CB9C77B0028CC31 /* GSRLocationsController.swift in Sources */,
+				42632D062CB9C77B0028CC31 /* GSRReservationsController.swift in Sources */,
+				42632D072CB9C77B0028CC31 /* GSRTabController.swift in Sources */,
+				42632D082CB9C77B0028CC31 /* GSRAPIResponse.swift in Sources */,
+				42632D092CB9C77B0028CC31 /* GSRBooking.swift in Sources */,
+				42632D0A2CB9C77B0028CC31 /* GSRDateHandler.swift in Sources */,
+				42632D0B2CB9C77B0028CC31 /* GSRGroup.swift in Sources */,
+				42632D0C2CB9C77B0028CC31 /* GSRGroupUser.swift in Sources */,
+				42632D0D2CB9C77B0028CC31 /* GSRLocation.swift in Sources */,
+				42632D0E2CB9C77B0028CC31 /* GSRLocationModel.swift in Sources */,
+				42632D0F2CB9C77B0028CC31 /* GSRReservation.swift in Sources */,
+				42632D102CB9C77B0028CC31 /* GSRRoom.swift in Sources */,
+				42632D112CB9C77B0028CC31 /* GSRTimeSlot.swift in Sources */,
+				42632D122CB9C77B0028CC31 /* GSRGroupNetworkManager..swift in Sources */,
+				42632D132CB9C77B0028CC31 /* GSRNetworkManager.swift in Sources */,
+				42ABED2C2CE8EB9F006533CD /* ContactModel.swift in Sources */,
+				42632D142CB9C77B0028CC31 /* GSRManageGroupViewModel.swift in Sources */,
+				42632D152CB9C77B0028CC31 /* GSRViewModel.swift in Sources */,
+				42632D162CB9C77B0028CC31 /* CreateGroupCell.swift in Sources */,
+				42632D172CB9C77B0028CC31 /* GroupCell.swift in Sources */,
+				42632D182CB9C77B0028CC31 /* GroupHeaderCell.swift in Sources */,
+				42632D192CB9C77B0028CC31 /* GroupIndividualSettingView.swift in Sources */,
+				42632D1A2CB9C77B0028CC31 /* GroupInviteUserCell.swift in Sources */,
+				42632D1B2CB9C77B0028CC31 /* GroupManageButtonCell.swift in Sources */,
+				42632D1C2CB9C77B0028CC31 /* GroupMemberCell.swift in Sources */,
+				42632D1D2CB9C77B0028CC31 /* GroupSettingsCell.swift in Sources */,
+				42632D1E2CB9C77B0028CC31 /* GSRColorCell.swift in Sources */,
+				42632D1F2CB9C77B0028CC31 /* GSRGroupIconView.swift in Sources */,
+				42632D202CB9C77B0028CC31 /* EmptyView.swift in Sources */,
+				42632D212CB9C77B0028CC31 /* GSRClosedView.swift in Sources */,
+				42632D222CB9C77B0028CC31 /* GSRLocationCell.swift in Sources */,
+				42632D232CB9C77B0028CC31 /* GSRRangeSlider.swift in Sources */,
+				42632D242CB9C77B0028CC31 /* GSRTimeCell.swift in Sources */,
+				42632D252CB9C77B0028CC31 /* NoReservationsCell.swift in Sources */,
+				42632D262CB9C77B0028CC31 /* ReservationCell.swift in Sources */,
+				42632D272CB9C77B0028CC31 /* RoomCell.swift in Sources */,
+				42632D282CB9C77B0028CC31 /* RangeSlider.swift in Sources */,
+				42632D292CB9C77B0028CC31 /* TextLayer.swift in Sources */,
+				42632D2A2CB9C77B0028CC31 /* ThumbLayer.swift in Sources */,
+				42632D2B2CB9C77B0028CC31 /* TrackLayer.swift in Sources */,
+				42632D2C2CB9C77B0028CC31 /* CalendarAPI.swift in Sources */,
+				42632D2D2CB9C77B0028CC31 /* CalendarEvent.swift in Sources */,
+				42632D2E2CB9C77B0028CC31 /* HomeCalendarCell.swift in Sources */,
+				42632D2F2CB9C77B0028CC31 /* HomeCalendarCellItem.swift in Sources */,
+				42632D302CB9C77B0028CC31 /* UniversityNotificationCell.swift in Sources */,
+				42632D312CB9C77B0028CC31 /* HomeDiningCell.swift in Sources */,
+				42632D322CB9C77B0028CC31 /* HomeDiningCellItem.swift in Sources */,
+				42632D332CB9C77B0028CC31 /* FeatureAnnouncement.swift in Sources */,
+				42632D342CB9C77B0028CC31 /* HomeFeatureCell.swift in Sources */,
+				42632D352CB9C77B0028CC31 /* HomeFeatureCellItem.swift in Sources */,
+				42632D362CB9C77B0028CC31 /* GSRGroupInviteCell.swift in Sources */,
+				42632D372CB9C77B0028CC31 /* HomeGroupInvitesCell.swift in Sources */,
+				42632D382CB9C77B0028CC31 /* HomeGroupInvitesCellItem.swift in Sources */,
+				42632D392CB9C77B0028CC31 /* BookingRowCell.swift in Sources */,
+				42632D3A2CB9C77B0028CC31 /* HomeGSRBookingButton.swift in Sources */,
+				42632D3B2CB9C77B0028CC31 /* HomeGSRCellItem.swift in Sources */,
+				42632D3C2CB9C77B0028CC31 /* HomeStudyRoomCell.swift in Sources */,
+				42632D3D2CB9C77B0028CC31 /* HomeGSRLocationsCell.swift in Sources */,
+				42632D3E2CB9C77B0028CC31 /* HomeGSRLocationsCellItem.swift in Sources */,
+				42632D3F2CB9C77B0028CC31 /* HomeReservationsCell.swift in Sources */,
+				42632D402CB9C77B0028CC31 /* HomeReservationsCellItem.swift in Sources */,
+				42632D412CB9C77B0028CC31 /* HomeLaundryCell.swift in Sources */,
+				42632D422CB9C77B0028CC31 /* HomeLaundryCellItem.swift in Sources */,
+				42632D432CB9C77B0028CC31 /* HomeNewsCell.swift in Sources */,
+				42632D442CB9C77B0028CC31 /* HomeNewsCellItem.swift in Sources */,
+				42632D452CB9C77B0028CC31 /* NativeNewsViewController.swift in Sources */,
+				42632D462CB9C77B0028CC31 /* NewsArticle.swift in Sources */,
+				42632D4C2CB9C77B0028CC31 /* HomePostCell.swift in Sources */,
+				42632D4D2CB9C77B0028CC31 /* HomePostCellItem.swift in Sources */,
+				42632D4E2CB9C77B0028CC31 /* Post.swift in Sources */,
+				42632D4F2CB9C77B0028CC31 /* HomeFlingCell.swift in Sources */,
+				42632D502CB9C77B0028CC31 /* HomeFlingCellItem.swift in Sources */,
+				42632D512CB9C77B0028CC31 /* HomeUpdateCellItem.swift in Sources */,
+				42632D522CB9C77B0028CC31 /* HomeCellConformable.swift in Sources */,
+				42632D532CB9C77B0028CC31 /* HomeCellHeader.swift in Sources */,
+				42632D542CB9C77B0028CC31 /* HomeCellProtocols.swift in Sources */,
+				42632D552CB9C77B0028CC31 /* HomeCellSafeArea.swift in Sources */,
+				42632D562CB9C77B0028CC31 /* BuildingMapWebviewController.swift in Sources */,
+				42632D572CB9C77B0028CC31 /* DiningCellSettingsController.swift in Sources */,
+				42632D582CB9C77B0028CC31 /* HomeViewController.swift in Sources */,
+				42632D592CB9C77B0028CC31 /* HomeViewController + Delegates.swift in Sources */,
+				42632D5A2CB9C77B0028CC31 /* HomeCellItem.swift in Sources */,
+				42632D5B2CB9C77B0028CC31 /* HomeItemTypes.swift in Sources */,
+				42632D5C2CB9C77B0028CC31 /* HomeTableViewModel.swift in Sources */,
+				42632D5D2CB9C77B0028CC31 /* HomeAPIService.swift in Sources */,
+				42632D5E2CB9C77B0028CC31 /* CalendarCardView.swift in Sources */,
+				42632D5F2CB9C77B0028CC31 /* HomeCardView.swift in Sources */,
+				42632D602CB9C77B0028CC31 /* HomeSublettingBanner.swift in Sources */,
+				42632D612CB9C77B0028CC31 /* HomeView.swift in Sources */,
+				42632D622CB9C77B0028CC31 /* HomeViewData.swift in Sources */,
+				42632D632CB9C77B0028CC31 /* HomeViewModel.swift in Sources */,
+				42632D642CB9C77B0028CC31 /* Model.swift in Sources */,
+				42632D652CB9C77B0028CC31 /* AddLaundryCell.swift in Sources */,
+				42632D662CB9C77B0028CC31 /* LaundryCell.swift in Sources */,
+				42632D672CB9C77B0028CC31 /* LaundryCell + Graph.swift in Sources */,
+				42632D682CB9C77B0028CC31 /* LaundryGraphView.swift in Sources */,
+				42632D692CB9C77B0028CC31 /* LaundryMachineCell.swift in Sources */,
+				42632D6A2CB9C77B0028CC31 /* LaundryMachinesView.swift in Sources */,
+				42632D6B2CB9C77B0028CC31 /* LaundryMachineCellTappable.swift in Sources */,
+				42632D6C2CB9C77B0028CC31 /* LaundryTableViewController.swift in Sources */,
+				42632D6D2CB9C77B0028CC31 /* RoomSelectionViewController.swift in Sources */,
+				42632D6E2CB9C77B0028CC31 /* LaundryNotificationCenter.swift in Sources */,
+				42632D6F2CB9C77B0028CC31 /* LaundryRoom.swift in Sources */,
+				42632D702CB9C77B0028CC31 /* LaundryAPIService.swift in Sources */,
+				42632D712CB9C77B0028CC31 /* RoomSelectionView.swift in Sources */,
+				42632D722CB9C77B0028CC31 /* Account.swift in Sources */,
+				42632D732CB9C77B0028CC31 /* AuthManager.swift in Sources */,
+				42632D742CB9C77B0028CC31 /* CampusExpressLoginController.swift in Sources */,
+				42632D752CB9C77B0028CC31 /* CampusExpressNetworkManager.swift in Sources */,
+				42632D762CB9C77B0028CC31 /* Degree.swift in Sources */,
+				42632D772CB9C77B0028CC31 /* LabsLoginController.swift in Sources */,
+				42632D782CB9C77B0028CC31 /* LabsLoginSwiftUI.swift in Sources */,
+				42632D792CB9C77B0028CC31 /* LoggedOutView.swift in Sources */,
+				42632D7A2CB9C77B0028CC31 /* PathAtPennNetworkManager.swift in Sources */,
+				42632D7B2CB9C77B0028CC31 /* PennCashNetworkManager.swift in Sources */,
+				42632D7C2CB9C77B0028CC31 /* PennInTouchNetworkManager.swift in Sources */,
+				42632D7D2CB9C77B0028CC31 /* AddressMapView.swift in Sources */,
+				42632D7E2CB9C77B0028CC31 /* MapViewController.swift in Sources */,
+				42632D802CB9C77B0028CC31 /* PacCodeNetworkManager.swift in Sources */,
+				42632D812CB9C77B0028CC31 /* PacCodeViewController.swift in Sources */,
+				42632D822CB9C77B0028CC31 /* ProfilePageNetworkManager.swift in Sources */,
+				42632D832CB9C77B0028CC31 /* InfoTableViewController.swift in Sources */,
+				42632D842CB9C77B0028CC31 /* InfoTableViewModel.swift in Sources */,
+				42632D852CB9C77B0028CC31 /* ProfilePageTableViewCell.swift in Sources */,
+				42632D862CB9C77B0028CC31 /* ProfilePageViewController.swift in Sources */,
+				42632D872CB9C77B0028CC31 /* ProfilePageViewModel.swift in Sources */,
+				42632D882CB9C77B0028CC31 /* ProfilePictureTableViewCell.swift in Sources */,
+				42632D892CB9C77B0028CC31 /* AboutViewController.swift in Sources */,
+				42632D8A2CB9C77B0028CC31 /* HeaderViewCell.swift in Sources */,
+				42632D8B2CB9C77B0028CC31 /* MoreCell.swift in Sources */,
+				42632D8C2CB9C77B0028CC31 /* MoreHeaderView.swift in Sources */,
+				42632D8D2CB9C77B0028CC31 /* MoreView.swift in Sources */,
+				42632D8E2CB9C77B0028CC31 /* MoreViewController.swift in Sources */,
+				42632D8F2CB9C77B0028CC31 /* ProfileRowView.swift in Sources */,
+				42632D902CB9C77B0028CC31 /* NewsViewController.swift in Sources */,
+				42632D912CB9C77B0028CC31 /* NotificationAPIModel.swift in Sources */,
+				42632D922CB9C77B0028CC31 /* NotificationsSetting.swift in Sources */,
+				42632D932CB9C77B0028CC31 /* NotificationsView.swift in Sources */,
+				42632D942CB9C77B0028CC31 /* NotificationsViewControllerSwiftUI.swift in Sources */,
+				42632D952CB9C77B0028CC31 /* NotificationViewModel.swift in Sources */,
+				42632D962CB9C77B0028CC31 /* NotificationPreference.swift in Sources */,
+				42632D972CB9C77B0028CC31 /* NotificationRequestable.swift in Sources */,
+				42632D982CB9C77B0028CC31 /* NotificationsTableViewCell.swift in Sources */,
+				42632D992CB9C77B0028CC31 /* NotificationsTableViewController.swift in Sources */,
+				42632D9A2CB9C77B0028CC31 /* OnboardingController.swift in Sources */,
+				42632D9B2CB9C77B0028CC31 /* Page.swift in Sources */,
+				42632D9C2CB9C77B0028CC31 /* PageCell.swift in Sources */,
+				421823FC2CCEB12D0028E510 /* PennEvent.swift in Sources */,
+				421823FD2CCEB12D0028E510 /* MailComposerCoordinator.swift in Sources */,
+				421823FE2CCEB12D0028E510 /* PennEventsAPIManager.swift in Sources */,
+				421823FF2CCEB12D0028E510 /* EventType.swift in Sources */,
+				42632D9D2CB9C77B0028CC31 /* SAConfettiView.swift in Sources */,
+				42632D9E2CB9C77B0028CC31 /* SelectionCell.swift in Sources */,
+				42632D9F2CB9C77B0028CC31 /* AIChatModel.swift in Sources */,
+				42632DA02CB9C77B0028CC31 /* AIChatView.swift in Sources */,
+				42632DA12CB9C77B0028CC31 /* AIChatViewModel.swift in Sources */,
+				42632DA22CB9C77B0028CC31 /* ChatMessage.swift in Sources */,
+				42632DA32CB9C77B0028CC31 /* ChatMessageView.swift in Sources */,
+				42632DA42CB9C77B0028CC31 /* PollQuestion.swift in Sources */,
+				42632DA52CB9C77B0028CC31 /* PollsNetworkManager.swift in Sources */,
+				42632DA62CB9C77B0028CC31 /* PollsView.swift in Sources */,
+				42632DA82CB9C77B0028CC31 /* PollView.swift in Sources */,
+				42632DA92CB9C77B0028CC31 /* PreferencesView.swift in Sources */,
+				42632DAA2CB9C77B0028CC31 /* PreferencesViewController.swift in Sources */,
+				42632DAB2CB9C77B0028CC31 /* PermissionView.swift in Sources */,
+				42632DAC2CB9C77B0028CC31 /* PrivacyPermissionDelegate.swift in Sources */,
+				42632DAD2CB9C77B0028CC31 /* PrivacyPreference.swift in Sources */,
+				42632DAE2CB9C77B0028CC31 /* PrivacyTableViewCell.swift in Sources */,
+				42632DAF2CB9C77B0028CC31 /* PrivacyTableViewController.swift in Sources */,
+				42632DB02CB9C77B0028CC31 /* AppDelegate.swift in Sources */,
+				42632DB12CB9C77B0028CC31 /* AppDelegate+NotificationExtension.swift in Sources */,
+				42632DB22CB9C77B0028CC31 /* ControllerModel.swift in Sources */,
+				42632DB32CB9C77B0028CC31 /* Environment.swift in Sources */,
+				42632DB42CB9C77B0028CC31 /* Features.swift in Sources */,
+				42632DB52CB9C77B0028CC31 /* MainTabView.swift in Sources */,
+				42632DB62CB9C77B0028CC31 /* PennMobile.swift in Sources */,
+				42632DB72CB9C77B0028CC31 /* RootView.swift in Sources */,
+				42632DB82CB9C77B0028CC31 /* RootViewController.swift in Sources */,
+				42632DB92CB9C77B0028CC31 /* SplashViewController.swift in Sources */,
+				42632DBA2CB9C77B0028CC31 /* TabBarController.swift in Sources */,
+				42632DBB2CB9C77B0028CC31 /* Toasts.swift in Sources */,
+				42632DBC2CB9C77B0028CC31 /* MyListingsActivity.swift in Sources */,
+				42632DBD2CB9C77B0028CC31 /* NewListingForm.swift in Sources */,
+				42632DBE2CB9C77B0028CC31 /* MarketplaceFilterView.swift in Sources */,
+				42632DBF2CB9C77B0028CC31 /* MarketplaceView.swift in Sources */,
+				42632DC02CB9C77B0028CC31 /* SubletCandidatesView.swift in Sources */,
+				42632DC12CB9C77B0028CC31 /* SubletDetailView.swift in Sources */,
+				42632DC22CB9C77B0028CC31 /* SubletDisplayRow.swift in Sources */,
+				42632DC32CB9C77B0028CC31 /* SubletInterestForm.swift in Sources */,
+				42632DC42CB9C77B0028CC31 /* SubletMapView.swift in Sources */,
+				42632DC52CB9C77B0028CC31 /* SublettingAPI.swift in Sources */,
+				42632DC62CB9C77B0028CC31 /* SublettingViewModel.swift in Sources */,
 				89EA262E290F9411008F26CF /* Intents.intentdefinition in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
