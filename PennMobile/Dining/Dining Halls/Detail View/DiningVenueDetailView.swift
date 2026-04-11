@@ -85,8 +85,12 @@ struct DiningVenueDetailView: View {
                         
                         VStack {
                             if self.pickerIndex == 0 {
+<<<<<<< HEAD:PennMobile/Dining/Dining Halls/Detail View/DiningVenueDetailView.swift
                                 DiningVenueDetailMenuView(menus: diningVM.diningMenus[venue.id]?.menus ?? [], id: venue.id, venue: venue, parentScrollProxy: fullReader,
                                                           parentScrollOffset: $contentOffset)
+=======
+                                RefactorDiningHallMenuSubview(venue: venue)
+>>>>>>> ec40b11a (Fold into old view):PennMobile/Dining/SwiftUI/Views/Venue/Detail View/DiningVenueDetailView.swift
                             } else if self.pickerIndex == 1 {
                                 DiningVenueDetailHoursView(for: venue)
                                     .padding(.horizontal)
