@@ -95,8 +95,8 @@
 		216640601EBADADA00746B8E /* PennMobile.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PennMobile.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		42632DEF2CB9C77B0028CC31 /* keyword.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = keyword.strings; sourceTree = "<group>"; };
 		42632DF02CB9C77B0028CC31 /* title.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = title.strings; sourceTree = "<group>"; };
-		42632DF22CB9C77B0028CC31 /* AvenirNextLTPro-Bold.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "AvenirNextLTPro-Bold.otf"; sourceTree = "<group>"; };
-		42632DF32CB9C77B0028CC31 /* AvenirNextLTPro-Regular.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "AvenirNextLTPro-Regular.otf"; sourceTree = "<group>"; };
+		42632DF22CB9C77B0028CC31 /* AvenirNextLTPro-Bold.otf */ = {isa = PBXFileReference; lastKnownFileType = text; path = "AvenirNextLTPro-Bold.otf"; sourceTree = "<group>"; };
+		42632DF32CB9C77B0028CC31 /* AvenirNextLTPro-Regular.otf */ = {isa = PBXFileReference; lastKnownFileType = text; path = "AvenirNextLTPro-Regular.otf"; sourceTree = "<group>"; };
 		42632DF52CB9C77B0028CC31 /* background.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = background.jpg; sourceTree = "<group>"; };
 		42632DF62CB9C77B0028CC31 /* Framefile.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Framefile.json; sourceTree = "<group>"; };
 		42632DF72CB9C77B0028CC31 /* screenshots.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = screenshots.html; sourceTree = "<group>"; };
@@ -735,7 +735,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = "$(CF_BUNDLE_SHORT_VERSION_STRING)";
+				MARKETING_VERSION = 8.11.7;
 				OTHER_LDFLAGS = (
 					"-ObjC",
 					"$(inherited)",
@@ -775,7 +775,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = "$(CF_BUNDLE_SHORT_VERSION_STRING)";
+				MARKETING_VERSION = 8.11.7;
 				ONLY_ACTIVE_ARCH = NO;
 				OTHER_LDFLAGS = (
 					"-ObjC",
