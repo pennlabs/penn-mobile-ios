@@ -46,26 +46,28 @@ struct DiningVenueDetailMenuView: View {
     /// If the selected date is not the current day, return the first menu.
     /// If at any point, the list of menus is empty, return nil.
     func getMenu() -> DiningMenu? {
-        if let relevantMeal = venue.currentStatus().relevantMeal,
-           let meal = menus.matchMenu(with: relevantMeal),
-           Calendar.current.isDate(relevantMeal.starttime, inSameDayAs: menuDate) {
-            return meal
-        } else {
-            return venue.mealsOnDate(menuDate).compactMap({ menus.matchMenu(with: $0) }).first
+        if menus.isEmpty {
+            return nil
         }
+        
+        if !Calendar.current.isDate(menuDate, inSameDayAs: Date()) {
+            return menus[0]
+        }
+        
+        if let relevantMeal = venue.currentStatus().relevantMeal,
+           let menu = menus.matchMenu(with: relevantMeal) {
+            return menu
+        }
+
+        return menus.first
     }
     
     var body: some View {
         LazyVStack(pinnedViews: [.sectionHeaders]) {
             HStack {
-                if let currentMenu {
-                    let boundMenu = Binding { currentMenu } set: { new in
-                        withAnimation {
-                            self.currentMenu = new
-                        }
-                    }
-                    Picker("Menu", selection: boundMenu) {
-                        ForEach(menus.sorted(by: { $0.startTime < $1.endTime }), id: \.self) { menu in
+                if currentMenu != nil {
+                    Picker("Menu", selection: $currentMenu) {
+                        ForEach(menus, id: \.self) { menu in
                             Text(menu.service)
                                 .tag(menu)
                         }
@@ -88,7 +90,7 @@ struct DiningVenueDetailMenuView: View {
             }
         }
         .onChange(of: menuDate) {
-            Task {
+            Task.init() {
                 await diningVM.refreshMenus(cache: true, at: menuDate)
                 menus = diningVM.diningMenus[venue.id]?.menus ?? []
                 currentMenu = getMenu()
