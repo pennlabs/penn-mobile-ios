@@ -75,13 +75,6 @@ struct DiningVenueDetailView: View {
                                 }
                             }
                             .pickerStyle(SegmentedPickerStyle())
-                            
-                            Button {
-                                showMenu.toggle()
-                            } label: {
-                                Image(systemName:"safari")
-                                    .font(.largeTitle)
-                            }
                             .sheet(isPresented: $showMenu) {
                                 WebView(url: URL(string: DiningVenue.menuUrlDict[venue.id] ?? "https://university-of-pennsylvania.cafebonappetit.com/")!)
                             }
@@ -92,8 +85,7 @@ struct DiningVenueDetailView: View {
                         
                         VStack {
                             if self.pickerIndex == 0 {
-                                DiningVenueDetailMenuView(menus: diningVM.diningMenus[venue.id]?.menus ?? [], id: venue.id, venue: venue, parentScrollProxy: fullReader,
-                                                          parentScrollOffset: $contentOffset)
+                                RefactorDiningHallMenuSubview(venue: venue)
                             } else if self.pickerIndex == 1 {
                                 DiningVenueDetailHoursView(for: venue)
                                     .padding(.horizontal)
@@ -117,6 +109,14 @@ struct DiningVenueDetailView: View {
                 .navigationTitle(Text(showTitle ? venue.name : ""))
                 .navigationBarTitleDisplayMode(.inline)
                 .toolbar {
+                    ToolbarItem {
+                        Button {
+                            showMenu.toggle()
+                        } label: {
+                            Image(systemName:"safari")
+                                .font(.system(size: 20, weight: .light))
+                        }
+                    }
                     ToolbarItem {
                         Button(action: isFavorite ? { diningVM.removeVenueFromFavorites(venue: venue) } : { diningVM.addVenueToFavorites(venue: venue) }) {
                             Image(systemName: isFavorite ? "star.fill" : "star")
