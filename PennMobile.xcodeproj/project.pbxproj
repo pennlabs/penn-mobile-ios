@@ -25,8 +25,9 @@
 		6ECB4C2D2ACA6F7600F7379A /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 6ECB4C2C2ACA6F7600F7379A /* Kingfisher */; };
 		7348F0502F807CEB002901E4 /* LabsPlatformSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 7348F04F2F807CEB002901E4 /* LabsPlatformSwift */; };
 		734BED9B2D9DE4B700964811 /* PennForms in Frameworks */ = {isa = PBXBuildFile; productRef = 734BED9A2D9DE4B700964811 /* PennForms */; };
-		7353066A2F82AE1700299200 /* LabsPlatformSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 735306692F82AE1700299200 /* LabsPlatformSwift */; };
 		735727032F4CE1B200213ACA /* LabsPlatformSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 735727022F4CE1B200213ACA /* LabsPlatformSwift */; };
+		737F2B27304A244C0093F7A0 /* LabsPlatformSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 737F2B26304A244C0093F7A0 /* LabsPlatformSwift */; };
+		737F2B2A304A38800093F7A0 /* LabsPlatformSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 737F2B29304A38800093F7A0 /* LabsPlatformSwift */; };
 		73E7A02C2CF158F3007BC1E3 /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = 73E7A02B2CF158F3007BC1E3 /* Lottie */; };
 		8932693528FC75A5003D4BF9 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8932693428FC75A5003D4BF9 /* WidgetKit.framework */; };
 		8932693728FC75A5003D4BF9 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8932693628FC75A5003D4BF9 /* SwiftUI.framework */; };
@@ -94,8 +95,8 @@
 		216640601EBADADA00746B8E /* PennMobile.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PennMobile.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		42632DEF2CB9C77B0028CC31 /* keyword.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = keyword.strings; sourceTree = "<group>"; };
 		42632DF02CB9C77B0028CC31 /* title.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = title.strings; sourceTree = "<group>"; };
-		42632DF22CB9C77B0028CC31 /* AvenirNextLTPro-Bold.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "AvenirNextLTPro-Bold.otf"; sourceTree = "<group>"; };
-		42632DF32CB9C77B0028CC31 /* AvenirNextLTPro-Regular.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "AvenirNextLTPro-Regular.otf"; sourceTree = "<group>"; };
+		42632DF22CB9C77B0028CC31 /* AvenirNextLTPro-Bold.otf */ = {isa = PBXFileReference; lastKnownFileType = text; path = "AvenirNextLTPro-Bold.otf"; sourceTree = "<group>"; };
+		42632DF32CB9C77B0028CC31 /* AvenirNextLTPro-Regular.otf */ = {isa = PBXFileReference; lastKnownFileType = text; path = "AvenirNextLTPro-Regular.otf"; sourceTree = "<group>"; };
 		42632DF52CB9C77B0028CC31 /* background.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = background.jpg; sourceTree = "<group>"; };
 		42632DF62CB9C77B0028CC31 /* Framefile.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Framefile.json; sourceTree = "<group>"; };
 		42632DF72CB9C77B0028CC31 /* screenshots.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = screenshots.html; sourceTree = "<group>"; };
@@ -192,11 +193,12 @@
 				734BED9B2D9DE4B700964811 /* PennForms in Frameworks */,
 				734BED9B2D9DE4B700964811 /* PennForms in Frameworks */,
 				6CA1ACDB271D2D5000EDB967 /* Kingfisher in Frameworks */,
-				7353066A2F82AE1700299200 /* LabsPlatformSwift in Frameworks */,
+				737F2B27304A244C0093F7A0 /* LabsPlatformSwift in Frameworks */,
 				6C4CC1FA26E6B1720000B4A8 /* SwiftyJSON in Frameworks */,
 				6CE12F9226E82DC600284D9F /* FirebaseCrashlytics in Frameworks */,
 				895A1ABB2CB98F7100E161AE /* SCLAlertView in Frameworks */,
 				F213CCE223C3EE3E000AD90F /* SwiftSoup in Frameworks */,
+				737F2B2A304A38800093F7A0 /* LabsPlatformSwift in Frameworks */,
 				6E4D821C2AC8C91C009AB78E /* PennMobileShared.framework in Frameworks */,
 				7348F0502F807CEB002901E4 /* LabsPlatformSwift in Frameworks */,
 				895A1AB52CB98E9000E161AE /* XLPagerTabStrip in Frameworks */,
@@ -372,7 +374,8 @@
 				734BED9A2D9DE4B700964811 /* PennForms */,
 				735727022F4CE1B200213ACA /* LabsPlatformSwift */,
 				7348F04F2F807CEB002901E4 /* LabsPlatformSwift */,
-				735306692F82AE1700299200 /* LabsPlatformSwift */,
+				737F2B26304A244C0093F7A0 /* LabsPlatformSwift */,
+				737F2B29304A38800093F7A0 /* LabsPlatformSwift */,
 			);
 			productName = PennMobile;
 			productReference = 216640601EBADADA00746B8E /* PennMobile.app */;
@@ -481,7 +484,7 @@
 				734BED992D9DE4B700964811 /* XCRemoteSwiftPackageReference "PennForms" */,
 				73E7A02A2CF158F3007BC1E3 /* XCRemoteSwiftPackageReference "lottie-ios" */,
 				734BED992D9DE4B700964811 /* XCRemoteSwiftPackageReference "PennForms" */,
-				735306682F82AE1700299200 /* XCRemoteSwiftPackageReference "labs-platform-swift" */,
+				737F2B28304A387F0093F7A0 /* XCRemoteSwiftPackageReference "labs-platform-swift" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 216640611EBADADA00746B8E /* Products */;
@@ -593,7 +596,7 @@
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CF_BUNDLE_SHORT_VERSION_STRING = 8.11.0;
+				CF_BUNDLE_SHORT_VERSION_STRING = 8.11.6;
 				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
@@ -656,7 +659,7 @@
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CF_BUNDLE_SHORT_VERSION_STRING = 8.11.0;
+				CF_BUNDLE_SHORT_VERSION_STRING = 8.11.6;
 				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
@@ -727,12 +730,12 @@
 				EXCLUDED_ARCHS = "";
 				GCC_PREFIX_HEADER = "";
 				INFOPLIST_FILE = PennMobile/Supporting_Files/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = "$(CF_BUNDLE_SHORT_VERSION_STRING)";
+				MARKETING_VERSION = 8.11.7;
 				OTHER_LDFLAGS = (
 					"-ObjC",
 					"$(inherited)",
@@ -767,12 +770,12 @@
 				EXCLUDED_ARCHS = "";
 				GCC_PREFIX_HEADER = "";
 				INFOPLIST_FILE = PennMobile/Supporting_Files/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = "$(CF_BUNDLE_SHORT_VERSION_STRING)";
+				MARKETING_VERSION = 8.11.7;
 				ONLY_ACTIVE_ARCH = NO;
 				OTHER_LDFLAGS = (
 					"-ObjC",
@@ -939,7 +942,8 @@
 				CLANG_ENABLE_OBJC_WEAK = YES;
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CODE_SIGN_ENTITLEMENTS = Widget/WidgetExtension.entitlements;
-				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
 				CODE_SIGN_STYLE = Manual;
 				CURRENT_PROJECT_VERSION = "$(CF_BUNDLE_SHORT_VERSION_STRING)";
 				DEVELOPMENT_TEAM = "";
@@ -1035,12 +1039,12 @@
 				kind = branch;
 			};
 		};
-		735306682F82AE1700299200 /* XCRemoteSwiftPackageReference "labs-platform-swift" */ = {
+		737F2B28304A387F0093F7A0 /* XCRemoteSwiftPackageReference "labs-platform-swift" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/pennlabs/labs-platform-swift";
 			requirement = {
-				kind = revision;
-				revision = e09205b69961ee8390c792ba7ecbf547f7f93ce4;
+				kind = exactVersion;
+				version = 1.2.0;
 			};
 		};
 		73E7A02A2CF158F3007BC1E3 /* XCRemoteSwiftPackageReference "lottie-ios" */ = {
@@ -1146,13 +1150,17 @@
 			package = 734BED992D9DE4B700964811 /* XCRemoteSwiftPackageReference "PennForms" */;
 			productName = PennForms;
 		};
-		735306692F82AE1700299200 /* LabsPlatformSwift */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 735306682F82AE1700299200 /* XCRemoteSwiftPackageReference "labs-platform-swift" */;
-			productName = LabsPlatformSwift;
-		};
 		735727022F4CE1B200213ACA /* LabsPlatformSwift */ = {
 			isa = XCSwiftPackageProductDependency;
+			productName = LabsPlatformSwift;
+		};
+		737F2B26304A244C0093F7A0 /* LabsPlatformSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LabsPlatformSwift;
+		};
+		737F2B29304A38800093F7A0 /* LabsPlatformSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 737F2B28304A387F0093F7A0 /* XCRemoteSwiftPackageReference "labs-platform-swift" */;
 			productName = LabsPlatformSwift;
 		};
 		73E7A02B2CF158F3007BC1E3 /* Lottie */ = {

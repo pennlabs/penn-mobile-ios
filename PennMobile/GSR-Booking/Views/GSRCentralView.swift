@@ -44,9 +44,11 @@ struct GSRCentralView: View {
                 self.showErrorRefresh = false
             }
         } catch {
-            presentToast(.init(message: String.LocalizationValue(error.localizedDescription)))
-            withAnimation {
-                self.showErrorRefresh = true
+            if !(error is CancellationError || (error as? URLError)?.code == .cancelled) {
+                presentToast(.init(message: String.LocalizationValue(error.localizedDescription)))
+                withAnimation {
+                    self.showErrorRefresh = true
+                }
             }
         }
         self.refreshButtonDisabled = false
@@ -114,7 +116,6 @@ struct GSRCentralView: View {
                 }
                 .environmentObject(vm)
                 .navigationBarTitleDisplayMode(.inline)
-                .task(handleInitialState)
                 .toolbar {
                     if showErrorRefresh {
                         ToolbarItem(placement: .primaryAction) {
@@ -129,9 +130,10 @@ struct GSRCentralView: View {
                 }
             }
             .ignoresSafeArea(edges: .horizontal)
+            .task(handleInitialState)
         } else {
             GSRGuestLandingPage()
-            .navigationBarHidden(true)
+                .navigationBarHidden(true)
         }
     }
 }
