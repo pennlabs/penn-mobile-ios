@@ -2146,8 +2146,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-<<<<<<< HEAD
-=======
 				42632E282CB9C77B0028CC31 /* Course.swift in Sources */,
 				42632E292CB9C77B0028CC31 /* ScheduleView.swift in Sources */,
 				42632E2A2CB9C77B0028CC31 /* DiningBalance.swift in Sources */,
@@ -2181,7 +2179,6 @@
 				42632E452CB9C77B0028CC31 /* NetworkingError.swift in Sources */,
 				42632E462CB9C77B0028CC31 /* SubletDisplayBox.swift in Sources */,
 				42632E472CB9C77B0028CC31 /* SublettingModels.swift in Sources */,
->>>>>>> 9c7eda96 (Nutrition Label and Custom Picker)
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
