@@ -21,7 +21,8 @@ struct DiningVenueView: View {
     @State var widgetsNeedRefresh = true
 
     @State private var favoritesEditMode: EditMode = .inactive
-
+    @State private var showMenuSearch = false
+    
     func triggerRefresh() {
         if case .refreshing(let task) = refreshState {
             task?.cancel()
@@ -120,6 +121,11 @@ struct DiningVenueView: View {
             
             ForEach(diningVM.ordering, id: \.self) { venueType in
                 Section(header: CustomHeader(name: venueType.fullDisplayName).environmentObject(diningAnalyticsViewModel)) {
+                    if venueType == .dining {
+                        DiningMenuSearchPill { showMenuSearch = true }
+                            .listRowSeparator(.hidden)
+                    }
+
                     ForEach(diningVM.diningVenues[venueType] ?? []) { venue in
                         if favoritesEditMode == .active {
                             HStack {
@@ -171,6 +177,7 @@ struct DiningVenueView: View {
             }
         }
         .listStyle(.plain)
+        .fullScreenCover(isPresented: $showMenuSearch) { DiningMenuBrowserView() }
     }
 }
 

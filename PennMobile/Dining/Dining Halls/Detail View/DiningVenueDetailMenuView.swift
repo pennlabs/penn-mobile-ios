@@ -54,25 +54,12 @@ struct DiningVenueDetailMenuView: View {
             return menus[0]
         }
         
-        if let label = venue.currentMealType {
-            // Attempt to find a menu with an exact match for the current meal
-            if let menu = menus.first(where: { $0.service == label }) {
-                return menu
-            }
-            
-            // Attempt to find a menu for a "light" version of a meal
-            // swiftlint:disable <no_space_in_method_call>
-            let regex = /Light (.*)/
-            if let match = try? regex.wholeMatch(in: label), let menu = menus.first(where: { $0.service == match.1 }) {
-                return menu
-            }
+        if let relevantMeal = venue.currentStatus().relevantMeal,
+           let menu = menus.matchMenu(with: relevantMeal) {
+            return menu
         }
-        
-        guard let nearestIndex = venue.currentOrNearestMealIndex, nearestIndex < menus.endIndex else {
-            return nil
-        }
-        
-        return menus[nearestIndex]
+
+        return menus.first
     }
     
     var body: some View {
