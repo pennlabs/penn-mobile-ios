@@ -14,7 +14,8 @@ import PennMobileShared
 struct RefactorDiningHallMenuSubview: View {
     @ObservedObject private var diningVM = DiningViewModel.instance
     @StateObject private var vm: ViewModel
-    @State private var headerOffset: CGFloat = 0
+    /// Bottom of the pinned tab bar, in the enclosing vertical scroll view's visible coordinates.
+    @State private var headerBottom: CGFloat = 0
     
     class ViewModel: ObservableObject {
         let venue: DiningVenue
@@ -25,14 +26,7 @@ struct RefactorDiningHallMenuSubview: View {
         @Published private(set) var menus: [DiningMenu]
         
         @Published var focusedItem: DiningStationItem? = nil
-        @Published var focusedStation: DiningStation? = nil {
-            willSet {
-                // if it's more than one station away from the current ID, don't animate scrolling
-//                if newValue != focusedStation {
-//                    print("hello")
-//                }
-            }
-        }
+        @Published var focusedStation: DiningStation? = nil
         
         @MainActor init(venue: DiningVenue) {
             self.venue = venue
@@ -61,6 +55,7 @@ struct RefactorDiningHallMenuSubview: View {
         }
         
         func setFocusedStation(_ station: DiningStation?) {
+            guard station != focusedStation else { return }
             self.focusedStation = station
         }
         
@@ -106,107 +101,128 @@ struct RefactorDiningHallMenuSubview: View {
         }
         
         if let current = vm.currentMenu {
+            let stations = current.sortedStations
             ScrollViewReader { proxy in
                 LazyVStack(alignment: .leading, spacing: 0, pinnedViews: [.sectionHeaders]) {
-                    Section(header: GeometryReader { headerGeo in
-                        VStack {
-                            RefactorDiningHallMenuHeader(menu: current)
-                                .environmentObject(vm)
-                                .onAppear {
-                                    headerOffset = headerGeo.frame(in: .global).minY
-                                }
-                                .onChange(of: headerGeo.frame(in: .global).minY) { newValue in
-                                    headerOffset = newValue
-                                }
-                                .frame(height: 50)
-                                
-                            Divider()
-                        }
-                        .background(.background)
-                    }, content: {
-                        let sorted = current.stations.sorted(by: { el1, el2 in
-                            return DiningStation.getWeight(station: el1) < DiningStation.getWeight(station: el2)
-                        })
-                        
-                        
-                        ForEach(sorted.indices, id: \.self) { index in
-                            Group {
-                                RefactorDiningStationHeader(station: sorted[index])
-                                RefactorDiningStationBody(station: sorted[index])
+                    Section {
+                        ForEach(stations, id: \.vertUID) { station in
+                            VStack(alignment: .leading, spacing: 0) {
+                                RefactorDiningStationHeader(station: station)
+                                RefactorDiningStationBody(station: station)
                             }
                             .padding(.horizontal)
                             .environmentObject(vm)
-                            .id(sorted[index].vertUID)
-                            .background {
-                                GeometryReader { sectionGeo in
-                                    let sectionTop = sectionGeo.frame(in: .global).minY
-                                    let sectionBottom = sectionGeo.frame(in: .global).maxY
-                                    
-                                    let isIntersecting = (sectionTop <= headerOffset + 50 && sectionBottom >= headerOffset + 50)
-                                    
-                                    Color.clear
-                                    .onAppear {
-                                        if isIntersecting {
-                                            vm.setFocusedStation(sorted[index])
-                                        }
-                                    }
-                                    .onChange(of: sectionTop) { _ in
-                                        if isIntersecting {
-                                            vm.setFocusedStation(sorted[index])
-                                        }
-                                    }
-                                }
+                            // scrollTo(anchor: .top) puts the target at the scroll view's top edge,
+                            // which is under the nav bar and tab bar. Place the target that far
+                            // above the station so the station lands just below the tab bar.
+                            .background(alignment: .top) {
+                                Color.clear
+                                    .frame(height: 1)
+                                    .alignmentGuide(.top) { _ in headerBottom }
+                                    .id(station.vertUID)
+                            }
+                            // The station crossing the bottom edge of the pinned bar is the focused one.
+                            .onGeometryChange(for: Bool.self) { geo in
+                                let frame = geo.frame(in: .scrollView(axis: .vertical))
+                                return frame.minY <= headerBottom + 1 && frame.maxY > headerBottom + 1
+                            } action: { isUnderHeader in
+                                if isUnderHeader { vm.setFocusedStation(station) }
                             }
                         }
-                    })
-                }
-            }
-        }
-    }
-}
-
-
-struct RefactorDiningHallMenuHeader: View {
-    let menu: DiningMenu
-    let sortedStations: [DiningStation]
-    @EnvironmentObject var vm: RefactorDiningHallMenuSubview.ViewModel
-    
-    init(menu: DiningMenu) {
-        self.menu = menu
-        self.sortedStations = menu.stations.sorted { el1, el2 in
-            return DiningStation.getWeight(station: el1) < DiningStation.getWeight(station: el2)
-        }
-    }
-    
-    
-    var body: some View {
-        ScrollViewReader { proxy in
-            ScrollView(.horizontal, showsIndicators: false) {
-                HStack(alignment: .center, spacing: 20) {
-                    ForEach(sortedStations, id: \.horizUID) { station in
-                        Text(station.name.uppercased())
-                            .font(.headline)
-                            .bold(station == vm.focusedStation)
-                            .underline(station == vm.focusedStation)
-                            
+                    } header: {
+                        DiningStationTabBar(stations: stations, focused: vm.focusedStation) { station in
+                            vm.setFocusedStation(station)
+                            withAnimation {
+                                proxy.scrollTo(station.vertUID, anchor: .top)
+                            }
+                        }
+                        .onGeometryChange(for: CGFloat.self) { $0.frame(in: .scrollView(axis: .vertical)).maxY } action: {
+                            headerBottom = $0
+                        }
                     }
                 }
             }
-            .padding(.horizontal)
-            .onChange(of: vm.focusedStation) {
-                guard let station = sortedStations.filter({ el in
-                    return el == vm.focusedStation
-                }).first else {
-                    return
-                }
-                withAnimation {
-                    proxy.scrollTo(station.horizUID, anchor: .leading)
-                }
-            }
         }
     }
 }
 
+extension DiningMenu {
+    var sortedStations: [DiningStation] {
+        stations.sorted { DiningStation.getWeight(station: $0) < DiningStation.getWeight(station: $1) }
+    }
+}
+
+/// Pinned, horizontally scrolling station tabs. Highlights the focused station
+/// and keeps it in view; tapping a tab asks the parent to scroll to that station.
+struct DiningStationTabBar: View {
+    let stations: [DiningStation]
+    let focused: DiningStation?
+    let onSelect: (DiningStation) -> Void
+
+    @Namespace private var selection
+
+    var body: some View {
+        ScrollViewReader { proxy in
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 4) {
+                    ForEach(stations, id: \.horizUID) { station in
+                        tab(station)
+                    }
+                }
+                .padding(6)
+            }
+            .onChange(of: focused) {
+                guard let focused else { return }
+                withAnimation {
+                    proxy.scrollTo(focused.horizUID, anchor: .center)
+                }
+            }
+        }
+        .stationTabBarBackground()
+    }
+
+    private func tab(_ station: DiningStation) -> some View {
+        let isSelected = station == focused
+        return Button {
+            onSelect(station)
+        } label: {
+            Text(NSString(string: station.name).localizedCapitalized)
+                .font(.subheadline.weight(.semibold))
+                .foregroundStyle(isSelected ? Color.white : Color.primary)
+                .padding(.horizontal, 14)
+                .padding(.vertical, 9)
+                .background {
+                    if isSelected {
+                        Capsule()
+                            .fill(Color.baseLabsBlue)
+                            .matchedGeometryEffect(id: "selection", in: selection)
+                    }
+                }
+                .contentShape(.capsule)
+        }
+        .buttonStyle(.plain)
+        .animation(.snappy, value: isSelected)
+        .accessibilityAddTraits(isSelected ? .isSelected : [])
+    }
+}
+
+private extension View {
+    /// iOS 26: a floating Liquid Glass capsule, like the system's own bars.
+    /// Earlier: a full-width bar material with a hairline, matching the navigation bar.
+    @ViewBuilder func stationTabBarBackground() -> some View {
+        if #available(iOS 26.0, *) {
+            self
+                .clipShape(.capsule)
+                .glassEffect(.regular, in: .capsule)
+                .padding(.horizontal)
+                .padding(.vertical, 6)
+        } else {
+            self
+                .background(.bar)
+                .overlay(alignment: .bottom) { Divider() }
+        }
+    }
+}
 
 struct RefactorDiningStationHeader: View {
     let station: DiningStation
@@ -273,6 +289,7 @@ struct RefactorDiningStationBody: View {
                         Image(systemName: "chevron.right")
                             .rotationEffect(Angle(degrees: vm.focusedItem == item ? 90 : 0))
                     }
+                    .contentShape(Rectangle()) // make the Spacer whitespace tappable too
                     
                     if vm.focusedItem == item {
                         NutritionLabelView(item: item)
@@ -334,7 +351,7 @@ struct NutritionLabelView: View {
                     
                     // Divider line similar to the label's rule
                     Divider()
-                        .background(Color.black)
+                        .background(Color.primary)
                         .padding(.vertical, 2)
                     
                     // Nutrient details
@@ -354,10 +371,10 @@ struct NutritionLabelView: View {
                 }
                 .padding(8)
                 // Mimic the bordered label look
-                .background(Color.white)
+                .background(Color(.systemBackground))
                 .overlay(
                     RoundedRectangle(cornerRadius: 2)
-                        .stroke(Color.black, lineWidth: 2)
+                        .stroke(Color.primary, lineWidth: 2)
                 )
             }
             if item.ingredients != "" {
